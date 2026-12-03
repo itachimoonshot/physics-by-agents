@@ -1,0 +1,56 @@
+{
+ "frozen": "PLAN.md section 9, 2026-11-21",
+ "tolerances_pct": {
+  "jet_nu": 25.0,
+  "channel_dp": 10.0,
+  "energy": 2.0
+ },
+ "shah_london_bracket": [
+  56.92,
+  96.0
+ ],
+ "rows": [
+  {
+   "check": "jet array Nu_d vs Robinson & Schnitzler",
+   "case": "J2",
+   "solver": 10.0951,
+   "reference": 25.79115379268726,
+   "unit": "-",
+   "delta_pct": -60.858284661687634,
+   "tol_pct": 25.0,
+   "pass": false
+  },
+  {
+   "check": "microchannel f_D*Re vs Shah-London bracket 56.9-96",
+   "case": "M2",
+   "solver": 93.448,
+   "reference": 96.0,
+   "unit": "-",
+   "delta_pct": -2.6583333333333403,
+   "tol_pct": 10.0,
+   "pass": true,
+   "note": "bracket 56.92-96.00"
+  },
+  {
+   "check": "energy balance mdot cp dT vs Q",
+   "case": "M2",
+   "solver": 0.0404,
+   "reference": 0.0,
+   "unit": "%",
+   "delta_pct": 0.0404,
+   "tol_pct": 2.0,
+   "pass": true
+  },
+  {
+   "check": "energy balance mdot cp dT vs Q",
+   "case": "J2",
+   "solver": 0.0203,
+   "reference": 0.0,
+   "unit": "%",
+   "delta_pct": 0.0203,
+   "tol_pct": 2.0,
+   "pass": true
+  }
+ ],
+ "all_pass": false
+}
