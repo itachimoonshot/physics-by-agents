@@ -1,0 +1,32 @@
+{
+  "job": "wing_timoshenko_check",
+  "element_type": "S4R",
+  "num_elements": 288,
+  "num_nodes": 333,
+  "F_tip_N": 10.0,
+  "analytical": {
+    "w_tip_mm": 12.464899524061346,
+    "w_bend_mm": 12.448770491803282,
+    "w_shear_mm": 0.016129032258064516,
+    "f1_Hz": 4.179520006131842
+  },
+  "abaqus": {
+    "frequencies_Hz": [
+      4.2151,
+      26.285,
+      36.032,
+      59.744,
+      73.249,
+      110.22
+    ],
+    "f1_Hz": 4.2151,
+    "w_tip_m": 0.012280714,
+    "w_tip_mm": 12.280714,
+    "RF3_total_N": -10.0
+  },
+  "errors_pct": {
+    "w_tip_pct": 1.477633443461041,
+    "f1_pct": 0.8512937805288122,
+    "RF3_equilibrium_pct": 0.0
+  }
+}

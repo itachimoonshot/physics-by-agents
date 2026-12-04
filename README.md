@@ -12,6 +12,7 @@ Each study in this repository packages an end-to-end, code-driven finite-element
 |---|---|---|---|
 | [`studies/rib-vs-thickness`](studies/rib-vs-thickness/) | Equal-mass (`80,000 mm³`, `216 g`) `200 × 100 mm` `6061-T6` lid: `4.0 mm` monolithic plate vs. `2.5 mm` skin + `10 × 15 mm` rib (`4-edge` vs. `2-edge` support, rib height sweep, `3 mm` fillet variant) | `Abaqus/Standard 2023` (`C3D8I`, quarter-symmetry) | 19 |
 | [`studies/datacenter-coldplate-jet-vs-microchannel`](studies/datacenter-coldplate-jet-vs-microchannel/) | `2 kW` AI GPU copper cold plate (`45 × 45 mm`, `30 °C` water, `3–6 L/min`): 100 parallel microchannels (`M1–M5`) vs. `22 × 22` confined-submerged jet array (`J1–J5`) | `OpenFOAM 13` (`foamMultiRun` steady laminar CHT) + `CadQuery` | 10 |
+| [`studies/satellite-solar-array-deployment-latch`](studies/satellite-solar-array-deployment-latch/) | `50 kg` SmallSat 3-panel Z-fold CFRP solar wing deployment: undamped (`645.8 MPa`) vs. viscous-damped (`197.4 MPa`) root-hinge latch-up shock & RW counter-torque (`18.05` vs. `0.857 N·m`) | `Abaqus/Standard 2023` (`C3D10` NLGEOM + `S4R` + `B31`) + `SciPy` 4-DOF ODE + `CadQuery` | 5 |
 
 ---
 

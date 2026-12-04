@@ -1,0 +1,61 @@
+{
+  "overall_pass": true,
+  "gates": {
+    "1_angular_momentum_conservation": {
+      "pass": true,
+      "threshold_pct": 0.01,
+      "undamped_error_pct": 5.840278188278604e-07,
+      "damped_error_pct": 1.2782077413733122e-07,
+      "max_error_pct": 5.840278188278604e-07
+    },
+    "2_latch_impulse_moment": {
+      "pass": true,
+      "threshold_pct": 15.0,
+      "undamped_abaqus_Nm": 67.951,
+      "undamped_analytical_1dof_Nm": 68.356,
+      "undamped_diff_pct": 0.592,
+      "damped_abaqus_Nm": 20.818,
+      "damped_analytical_1dof_Nm": 20.974,
+      "damped_diff_pct": 0.744,
+      "note": "Multi-mode flexible wing + compliant 3D Al 7075-T6 clevis/lug vs rigid-root 1-DOF energy balance."
+    },
+    "3_timoshenko_wing_and_modal": {
+      "pass": true,
+      "threshold_pct": 5.0,
+      "w_tip_abaqus_mm": 12.2807,
+      "w_tip_analytical_mm": 12.4649,
+      "w_tip_error_pct": 1.478,
+      "f1_abaqus_Hz": 4.2151,
+      "f1_analytical_Hz": 4.1795,
+      "f1_error_pct": 0.851,
+      "RF3_equilibrium_error_pct": 0.0
+    },
+    "4_mesh_convergence_L2_to_L3": {
+      "pass": true,
+      "threshold_sigma_pct": 3.0,
+      "threshold_wtip_pct": 2.0,
+      "L1_sigma_vm_fillet_MPa": 642.66,
+      "L2_sigma_vm_fillet_MPa": 645.838,
+      "L3_sigma_vm_fillet_MPa": 642.276,
+      "shift_sigma_L2_to_L3_pct": 0.555,
+      "L1_w_tip_mm": 114.28,
+      "L2_w_tip_mm": 114.55,
+      "L3_w_tip_mm": 114.62,
+      "shift_wtip_L2_to_L3_pct": 0.06
+    }
+  },
+  "deliverables": {
+    "kinematics_npz_finite": true,
+    "kinematics_npz_arrays": 26,
+    "vtu_undamped": {
+      "exists": false,
+      "valid": true,
+      "skipped": "VTU omitted from git; run run_abaqus_study.py to regenerate"
+    },
+    "vtu_damped": {
+      "exists": false,
+      "valid": true,
+      "skipped": "VTU omitted from git; run run_abaqus_study.py to regenerate"
+    }
+  }
+}

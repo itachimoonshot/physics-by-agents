@@ -1,0 +1,138 @@
+{
+  "parameters": {
+    "m_sat_kg": 50.0,
+    "I_sat_kgm2": 2.5,
+    "r_hinge_m": 0.25,
+    "L_panel_m": 0.6,
+    "L_hinge_m": 0.62,
+    "L_wing_total_m": 1.8599999999999999,
+    "W_panel_m": 0.4,
+    "m_panel_kg": 1.6,
+    "m_wing_kg": 4.800000000000001,
+    "I_wing_root_kgm2": 5.525600000000001,
+    "spring_tau0_Nm": [
+      0.55,
+      0.72,
+      0.4
+    ],
+    "spring_k_Nm_rad": [
+      0.1,
+      0.1,
+      0.06
+    ],
+    "damping_undamped_Nms_rad": [
+      0.02,
+      0.02,
+      0.01
+    ],
+    "damping_damped_Nms_rad": [
+      2.15,
+      0.45,
+      0.22
+    ]
+  },
+  "undamped": {
+    "free_floating": {
+      "case": "undamped_free_floating",
+      "rw_held": false,
+      "all_latched": true,
+      "t_latch_s": 2.0495979796736448,
+      "latch_times_s": {
+        "H3": 1.5244264442295048,
+        "H2": 1.5864004774316334,
+        "H1": 2.0495979796736448
+      },
+      "latch_omegas_rad_s": {
+        "H3": 12.273390373230267,
+        "H2": 5.065433912761518,
+        "H1": 0.8549339640397942
+      },
+      "omega_latch_H1_rad_s": 0.8549339640397942,
+      "omega_latch_H1_deg_s": 48.9841079018695,
+      "delta_theta_bus_deg": 26.282390998591122,
+      "max_omega_bus_deg_s": 31.80078364695728,
+      "L_wing_peak_Nms": 1.3875709403262246,
+      "max_L_total_error_Nms": 8.103800297476482e-09,
+      "L_conservation_error_pct": 5.840278188278604e-07,
+      "tau_RW_max_Nm": 0.0,
+      "H_RW_max_Nms": 0.0
+    },
+    "rw_held": {
+      "case": "undamped_rw_held",
+      "rw_held": true,
+      "all_latched": true,
+      "t_latch_s": 3.5068649533720366,
+      "latch_times_s": {
+        "H3": 1.520036660600036,
+        "H2": 1.5810089495505786,
+        "H1": 3.5068649533720366
+      },
+      "latch_omegas_rad_s": {
+        "H3": 12.468808236634738,
+        "H2": 4.976134977018033,
+        "H1": 0.4232791953327533
+      },
+      "omega_latch_H1_rad_s": 0.4232791953327533,
+      "omega_latch_H1_deg_s": 24.25211144826034,
+      "delta_theta_bus_deg": 0.0,
+      "max_omega_bus_deg_s": 0.0,
+      "L_wing_peak_Nms": 2.6159549028169766,
+      "max_L_total_error_Nms": 0.0,
+      "L_conservation_error_pct": 0.0,
+      "tau_RW_max_Nm": 18.049869707131233,
+      "H_RW_max_Nms": 2.6159549028169766
+    }
+  },
+  "damped": {
+    "free_floating": {
+      "case": "damped_free_floating",
+      "rw_held": false,
+      "all_latched": true,
+      "t_latch_s": 6.0134650000841665,
+      "latch_times_s": {
+        "H3": 1.968440954294604,
+        "H2": 2.486535139580492,
+        "H1": 6.0134650000841665
+      },
+      "latch_omegas_rad_s": {
+        "H3": 2.7057394738225033,
+        "H2": 1.2661761083079142,
+        "H1": 0.2623230730699082
+      },
+      "omega_latch_H1_rad_s": 0.2623230730699082,
+      "omega_latch_H1_deg_s": 15.030004955807645,
+      "delta_theta_bus_deg": 26.88649454111216,
+      "max_omega_bus_deg_s": 9.506933384958339,
+      "L_wing_peak_Nms": 0.4148182237141563,
+      "max_L_total_error_Nms": 5.302238648141611e-10,
+      "L_conservation_error_pct": 1.2782077413733122e-07,
+      "tau_RW_max_Nm": 0.0,
+      "H_RW_max_Nms": 0.0
+    },
+    "rw_held": {
+      "case": "damped_rw_held",
+      "rw_held": true,
+      "all_latched": true,
+      "t_latch_s": 7.3040138057279185,
+      "latch_times_s": {
+        "H3": 1.9990260297082874,
+        "H2": 2.519144596633319,
+        "H1": 7.3040138057279185
+      },
+      "latch_omegas_rad_s": {
+        "H3": 2.703792433038904,
+        "H2": 1.1260629242282176,
+        "H1": 0.22558920147916395
+      },
+      "omega_latch_H1_rad_s": 0.22558920147916395,
+      "omega_latch_H1_deg_s": 12.925309148482482,
+      "delta_theta_bus_deg": 0.0,
+      "max_omega_bus_deg_s": 0.0,
+      "L_wing_peak_Nms": 1.3941889517344803,
+      "max_L_total_error_Nms": 0.0,
+      "L_conservation_error_pct": 0.0,
+      "tau_RW_max_Nm": 0.8571880119025094,
+      "H_RW_max_Nms": 1.3941889517344803
+    }
+  }
+}
