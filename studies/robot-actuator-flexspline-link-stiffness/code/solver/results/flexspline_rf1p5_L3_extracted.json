@@ -1,0 +1,1468 @@
+{
+  "step2_loaded_63Nm": {
+    "T_rxn_Nmm": -59511.26748843447, 
+    "delta_theta_twist_rad": 0.0002479064477945669, 
+    "delta_theta_twist_arcmin": 0.8522395903625375, 
+    "cpress_max_MPa": 13.665225982666016, 
+    "T_equilibrium_error_pct": 5.5376706532786235, 
+    "T_rxn_Nm": -59.51126748843447, 
+    "k_flex_Nm_rad": 254128.1219607742, 
+    "sigma_vm_global_max_MPa": 354.60616302490234, 
+    "sigma_vm_fillet_max_MPa": 167.91852188110352
+  }, 
+  "job": "flexspline_rf1p5_L3", 
+  "theta_profile": [
+    {
+      "sigma_rim_hoop_MPa": 285.7413024902344, 
+      "sigma_fillet_preload_MPa": 85.22260665893555, 
+      "u_r_mm": 0.34929617643356325, 
+      "theta_deg": 0.0, 
+      "sigma_rim_vm_MPa": 282.3795166015625, 
+      "sigma_fillet_loaded_MPa": 87.26621437072754, 
+      "cpress_MPa": 13.665225982666016
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 284.8987083013833, 
+      "sigma_fillet_preload_MPa": 85.65349578857422, 
+      "u_r_mm": 0.3476538964498954, 
+      "theta_deg": 2.81, 
+      "sigma_rim_vm_MPa": 281.59266662597656, 
+      "sigma_fillet_loaded_MPa": 84.95876884460449, 
+      "cpress_MPa": 13.6542387008667
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 208.21422633021817, 
+      "sigma_fillet_preload_MPa": 86.91663360595703, 
+      "u_r_mm": 0.3427712194364802, 
+      "theta_deg": 5.62, 
+      "sigma_rim_vm_MPa": 208.5771369934082, 
+      "sigma_fillet_loaded_MPa": 83.48354530334473, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 281.8096930396067, 
+      "sigma_fillet_preload_MPa": 86.3047103881836, 
+      "u_r_mm": 0.34271524853580243, 
+      "theta_deg": 5.63, 
+      "sigma_rim_vm_MPa": 278.6022186279297, 
+      "sigma_fillet_loaded_MPa": 82.97981834411621, 
+      "cpress_MPa": 13.55841064453125
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 276.38342408806, 
+      "sigma_fillet_preload_MPa": 88.92758369445801, 
+      "u_r_mm": 0.33459363012022425, 
+      "theta_deg": 8.44, 
+      "sigma_rim_vm_MPa": 273.3386993408203, 
+      "sigma_fillet_loaded_MPa": 82.85770606994629, 
+      "cpress_MPa": 13.370146751403809
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 270.09960673446545, 
+      "sigma_fillet_preload_MPa": 91.55992698669434, 
+      "u_r_mm": 0.32331729912202534, 
+      "theta_deg": 11.25, 
+      "sigma_rim_vm_MPa": 267.2600860595703, 
+      "sigma_fillet_loaded_MPa": 84.42211532592773, 
+      "cpress_MPa": 13.26613712310791
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 262.8447975408134, 
+      "sigma_fillet_preload_MPa": 95.5441722869873, 
+      "u_r_mm": 0.30899574209814384, 
+      "theta_deg": 14.06, 
+      "sigma_rim_vm_MPa": 260.33270263671875, 
+      "sigma_fillet_loaded_MPa": 90.03402709960938, 
+      "cpress_MPa": 12.594444274902344
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 188.75494656867255, 
+      "sigma_fillet_preload_MPa": 102.10137939453125, 
+      "u_r_mm": 0.2917278541147324, 
+      "theta_deg": 16.87, 
+      "sigma_rim_vm_MPa": 189.6105079650879, 
+      "sigma_fillet_loaded_MPa": 94.51912307739258, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 253.09796728324943, 
+      "sigma_fillet_preload_MPa": 102.39252853393555, 
+      "u_r_mm": 0.2917175625032613, 
+      "theta_deg": 16.88, 
+      "sigma_rim_vm_MPa": 250.9715118408203, 
+      "sigma_fillet_loaded_MPa": 96.24993324279785, 
+      "cpress_MPa": 12.357685089111328
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 241.32677646472652, 
+      "sigma_fillet_preload_MPa": 109.34360694885254, 
+      "u_r_mm": 0.27163943642684085, 
+      "theta_deg": 19.69, 
+      "sigma_rim_vm_MPa": 239.64556884765625, 
+      "sigma_fillet_loaded_MPa": 102.71616172790527, 
+      "cpress_MPa": 12.004987716674805
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 228.16788785738214, 
+      "sigma_fillet_preload_MPa": 116.18399047851562, 
+      "u_r_mm": 0.24894495153840443, 
+      "theta_deg": 22.5, 
+      "sigma_rim_vm_MPa": 227.02072143554688, 
+      "sigma_fillet_loaded_MPa": 109.13627052307129, 
+      "cpress_MPa": 11.432628631591797
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 213.63193248323137, 
+      "sigma_fillet_preload_MPa": 122.74605941772461, 
+      "u_r_mm": 0.22385026285498388, 
+      "theta_deg": 25.31, 
+      "sigma_rim_vm_MPa": 213.06914520263672, 
+      "sigma_fillet_loaded_MPa": 115.26793098449707, 
+      "cpress_MPa": 10.877306938171387
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 197.94017443347087, 
+      "sigma_fillet_preload_MPa": 127.52630615234375, 
+      "u_r_mm": 0.19658087881308384, 
+      "theta_deg": 28.12, 
+      "sigma_rim_vm_MPa": 198.03089141845703, 
+      "sigma_fillet_loaded_MPa": 117.6502571105957, 
+      "cpress_MPa": 10.282852172851562
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 132.28196166838623, 
+      "sigma_fillet_preload_MPa": 128.74106979370117, 
+      "u_r_mm": 0.19665106556305348, 
+      "theta_deg": 28.13, 
+      "sigma_rim_vm_MPa": 136.0300521850586, 
+      "sigma_fillet_loaded_MPa": 120.91518592834473, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 181.29462100573085, 
+      "sigma_fillet_preload_MPa": 134.02722930908203, 
+      "u_r_mm": 0.16743896909738826, 
+      "theta_deg": 30.94, 
+      "sigma_rim_vm_MPa": 182.10453033447266, 
+      "sigma_fillet_loaded_MPa": 125.92056274414062, 
+      "cpress_MPa": 9.651712417602539
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 163.8437349842352, 
+      "sigma_fillet_preload_MPa": 138.49098587036133, 
+      "u_r_mm": 0.1366592972816912, 
+      "theta_deg": 33.75, 
+      "sigma_rim_vm_MPa": 165.45844268798828, 
+      "sigma_fillet_loaded_MPa": 130.15877532958984, 
+      "cpress_MPa": 9.008838653564453
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 145.76865393195726, 
+      "sigma_fillet_preload_MPa": 142.04315567016602, 
+      "u_r_mm": 0.10454724293090885, 
+      "theta_deg": 36.56, 
+      "sigma_rim_vm_MPa": 148.26190185546875, 
+      "sigma_fillet_loaded_MPa": 133.53204727172852, 
+      "cpress_MPa": 8.338069915771484
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 127.34747044341601, 
+      "sigma_fillet_preload_MPa": 144.61620712280273, 
+      "u_r_mm": 0.07130450416378041, 
+      "theta_deg": 39.37, 
+      "sigma_rim_vm_MPa": 130.9087677001953, 
+      "sigma_fillet_loaded_MPa": 134.8429946899414, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 119.02145460035663, 
+      "sigma_fillet_preload_MPa": 143.9267921447754, 
+      "u_r_mm": 0.07143154811617813, 
+      "theta_deg": 39.38, 
+      "sigma_rim_vm_MPa": 120.92297172546387, 
+      "sigma_fillet_loaded_MPa": 135.9668197631836, 
+      "cpress_MPa": 7.675129413604736
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 107.96441803120906, 
+      "sigma_fillet_preload_MPa": 146.1627426147461, 
+      "u_r_mm": 0.03754575805598043, 
+      "theta_deg": 42.19, 
+      "sigma_rim_vm_MPa": 112.63946914672852, 
+      "sigma_fillet_loaded_MPa": 137.4117774963379, 
+      "cpress_MPa": 7.000366687774658
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 88.14091444015503, 
+      "sigma_fillet_preload_MPa": 146.65423965454102, 
+      "u_r_mm": 0.0033020664962284786, 
+      "theta_deg": 45.0, 
+      "sigma_rim_vm_MPa": 98.0508041381836, 
+      "sigma_fillet_loaded_MPa": 137.8365821838379, 
+      "cpress_MPa": 6.342438220977783
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 83.38362172175275, 
+      "sigma_fillet_preload_MPa": 146.08045959472656, 
+      "u_r_mm": -0.030963182539209315, 
+      "theta_deg": 47.81, 
+      "sigma_rim_vm_MPa": 94.46522521972656, 
+      "sigma_fillet_loaded_MPa": 137.2310791015625, 
+      "cpress_MPa": 5.721104145050049
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 81.31942657390721, 
+      "sigma_fillet_preload_MPa": 143.6135139465332, 
+      "u_r_mm": -0.064953740883058, 
+      "theta_deg": 50.62, 
+      "sigma_rim_vm_MPa": 92.9274673461914, 
+      "sigma_fillet_loaded_MPa": 135.60541534423828, 
+      "cpress_MPa": 5.046173095703125
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 49.990072469753, 
+      "sigma_fillet_preload_MPa": 144.44927215576172, 
+      "u_r_mm": -0.06505869807945433, 
+      "theta_deg": 50.63, 
+      "sigma_rim_vm_MPa": 62.14254951477051, 
+      "sigma_fillet_loaded_MPa": 134.62414169311523, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 74.8225505747821, 
+      "sigma_fillet_preload_MPa": 141.78655242919922, 
+      "u_r_mm": -0.09837636776929107, 
+      "theta_deg": 53.44, 
+      "sigma_rim_vm_MPa": 83.81915283203125, 
+      "sigma_fillet_loaded_MPa": 132.9900894165039, 
+      "cpress_MPa": 3.784909725189209
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 76.88637985420799, 
+      "sigma_fillet_preload_MPa": 138.13702774047852, 
+      "u_r_mm": -0.13085867881458865, 
+      "theta_deg": 56.25, 
+      "sigma_rim_vm_MPa": 96.21102523803711, 
+      "sigma_fillet_loaded_MPa": 129.43682670593262, 
+      "cpress_MPa": 8.14315128326416
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 99.32286047602261, 
+      "sigma_fillet_preload_MPa": 133.56514739990234, 
+      "u_r_mm": -0.16220754875746177, 
+      "theta_deg": 59.06, 
+      "sigma_rim_vm_MPa": 111.71632766723633, 
+      "sigma_fillet_loaded_MPa": 125.02004623413086, 
+      "cpress_MPa": 1.9292000532150269
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 72.84799918990109, 
+      "sigma_fillet_preload_MPa": 128.15691757202148, 
+      "u_r_mm": -0.19096230755270413, 
+      "theta_deg": 61.87, 
+      "sigma_rim_vm_MPa": 79.20287895202637, 
+      "sigma_fillet_loaded_MPa": 119.83878326416016, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 123.56831645546427, 
+      "sigma_fillet_preload_MPa": 127.14466094970703, 
+      "u_r_mm": -0.1909896435463669, 
+      "theta_deg": 61.88, 
+      "sigma_rim_vm_MPa": 131.03925323486328, 
+      "sigma_fillet_loaded_MPa": 117.14072227478027, 
+      "cpress_MPa": 0.09983821958303452
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 125.83703019599443, 
+      "sigma_fillet_preload_MPa": 122.02274513244629, 
+      "u_r_mm": -0.21607404073254816, 
+      "theta_deg": 64.69, 
+      "sigma_rim_vm_MPa": 128.3570556640625, 
+      "sigma_fillet_loaded_MPa": 114.01997566223145, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 116.8516646929273, 
+      "sigma_fillet_preload_MPa": 115.30165672302246, 
+      "u_r_mm": -0.23704086024362056, 
+      "theta_deg": 67.5, 
+      "sigma_rim_vm_MPa": 117.19424438476562, 
+      "sigma_fillet_loaded_MPa": 107.72311592102051, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 100.0710829708047, 
+      "sigma_fillet_preload_MPa": 108.16709327697754, 
+      "u_r_mm": -0.25388676693347756, 
+      "theta_deg": 70.31, 
+      "sigma_rim_vm_MPa": 99.33192825317383, 
+      "sigma_fillet_loaded_MPa": 101.14657783508301, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 86.5910254459282, 
+      "sigma_fillet_preload_MPa": 100.83827590942383, 
+      "u_r_mm": -0.26690365280656203, 
+      "theta_deg": 73.12, 
+      "sigma_rim_vm_MPa": 86.1742172241211, 
+      "sigma_fillet_loaded_MPa": 94.53568458557129, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 4.595390390321847, 
+      "sigma_fillet_preload_MPa": 100.83520317077637, 
+      "u_r_mm": -0.2669157097372305, 
+      "theta_deg": 73.13, 
+      "sigma_rim_vm_MPa": 6.629492104053497, 
+      "sigma_fillet_loaded_MPa": 93.09214973449707, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 73.33874072999049, 
+      "sigma_fillet_preload_MPa": 93.85079383850098, 
+      "u_r_mm": -0.2765706011530977, 
+      "theta_deg": 75.94, 
+      "sigma_rim_vm_MPa": 73.25289154052734, 
+      "sigma_fillet_loaded_MPa": 88.19096374511719, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 59.16330993128289, 
+      "sigma_fillet_preload_MPa": 89.76799964904785, 
+      "u_r_mm": -0.28343850170764, 
+      "theta_deg": 78.75, 
+      "sigma_rim_vm_MPa": 59.43294906616211, 
+      "sigma_fillet_loaded_MPa": 82.47200393676758, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 46.03463758588428, 
+      "sigma_fillet_preload_MPa": 86.26598739624023, 
+      "u_r_mm": -0.2880729304241936, 
+      "theta_deg": 81.56, 
+      "sigma_rim_vm_MPa": 46.54183387756348, 
+      "sigma_fillet_loaded_MPa": 80.4926586151123, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 35.54295088486417, 
+      "sigma_fillet_preload_MPa": 83.17414665222168, 
+      "u_r_mm": -0.29097882237441874, 
+      "theta_deg": 84.37, 
+      "sigma_rim_vm_MPa": 36.028377532958984, 
+      "sigma_fillet_loaded_MPa": 80.23437881469727, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 16.17827607413706, 
+      "sigma_fillet_preload_MPa": 83.51300048828125, 
+      "u_r_mm": -0.2909802125556673, 
+      "theta_deg": 84.38, 
+      "sigma_rim_vm_MPa": 17.05729341506958, 
+      "sigma_fillet_loaded_MPa": 80.53953742980957, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 28.789927759090947, 
+      "sigma_fillet_preload_MPa": 81.74762344360352, 
+      "u_r_mm": -0.29255440240032116, 
+      "theta_deg": 87.19, 
+      "sigma_rim_vm_MPa": 29.077258110046387, 
+      "sigma_fillet_loaded_MPa": 81.73629570007324, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 26.468748092651367, 
+      "sigma_fillet_preload_MPa": 81.13877487182617, 
+      "u_r_mm": -0.293050616979599, 
+      "theta_deg": 90.0, 
+      "sigma_rim_vm_MPa": 26.626089096069336, 
+      "sigma_fillet_loaded_MPa": 84.09319877624512, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 28.78992776478972, 
+      "sigma_fillet_preload_MPa": 81.74762344360352, 
+      "u_r_mm": -0.29255440239978564, 
+      "theta_deg": 92.81, 
+      "sigma_rim_vm_MPa": 29.077258110046387, 
+      "sigma_fillet_loaded_MPa": 87.52294921875, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 16.17827607370758, 
+      "sigma_fillet_preload_MPa": 83.51300048828125, 
+      "u_r_mm": -0.29098021255531076, 
+      "theta_deg": 95.62, 
+      "sigma_rim_vm_MPa": 17.05729341506958, 
+      "sigma_fillet_loaded_MPa": 91.84824562072754, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 35.54295088486417, 
+      "sigma_fillet_preload_MPa": 83.17414665222168, 
+      "u_r_mm": -0.2909788223740027, 
+      "theta_deg": 95.63, 
+      "sigma_rim_vm_MPa": 36.028377532958984, 
+      "sigma_fillet_loaded_MPa": 90.63634490966797, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 46.03463758588428, 
+      "sigma_fillet_preload_MPa": 86.26598739624023, 
+      "u_r_mm": -0.2880729304230059, 
+      "theta_deg": 98.44, 
+      "sigma_rim_vm_MPa": 46.54183387756348, 
+      "sigma_fillet_loaded_MPa": 96.83687973022461, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 59.16330993241717, 
+      "sigma_fillet_preload_MPa": 89.76799964904785, 
+      "u_r_mm": -0.2834385017030977, 
+      "theta_deg": 101.25, 
+      "sigma_rim_vm_MPa": 59.43294906616211, 
+      "sigma_fillet_loaded_MPa": 102.23819923400879, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 73.33874073175, 
+      "sigma_fillet_preload_MPa": 93.85079383850098, 
+      "u_r_mm": -0.27657060115168336, 
+      "theta_deg": 104.06, 
+      "sigma_rim_vm_MPa": 73.25289154052734, 
+      "sigma_fillet_loaded_MPa": 107.89680480957031, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 4.595389546183575, 
+      "sigma_fillet_preload_MPa": 100.83520317077637, 
+      "u_r_mm": -0.26691570973723056, 
+      "theta_deg": 106.87, 
+      "sigma_rim_vm_MPa": 6.629491150379181, 
+      "sigma_fillet_loaded_MPa": 113.3423843383789, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 86.59102544592818, 
+      "sigma_fillet_preload_MPa": 100.83827590942383, 
+      "u_r_mm": -0.266903652806562, 
+      "theta_deg": 106.88, 
+      "sigma_rim_vm_MPa": 86.1742172241211, 
+      "sigma_fillet_loaded_MPa": 113.8161392211914, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 100.07108297080468, 
+      "sigma_fillet_preload_MPa": 108.16709327697754, 
+      "u_r_mm": -0.25388676693347756, 
+      "theta_deg": 109.69, 
+      "sigma_rim_vm_MPa": 99.33192825317383, 
+      "sigma_fillet_loaded_MPa": 122.68762588500977, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 116.85166455326497, 
+      "sigma_fillet_preload_MPa": 115.30165672302246, 
+      "u_r_mm": -0.23704086024362056, 
+      "theta_deg": 112.5, 
+      "sigma_rim_vm_MPa": 117.19424438476562, 
+      "sigma_fillet_loaded_MPa": 132.09963607788086, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 125.83702967298979, 
+      "sigma_fillet_preload_MPa": 122.02274513244629, 
+      "u_r_mm": -0.21607404073254816, 
+      "theta_deg": 115.31, 
+      "sigma_rim_vm_MPa": 128.3570556640625, 
+      "sigma_fillet_loaded_MPa": 140.55783081054688, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 123.56831624354368, 
+      "sigma_fillet_preload_MPa": 127.14466094970703, 
+      "u_r_mm": -0.19098964354636694, 
+      "theta_deg": 118.12, 
+      "sigma_rim_vm_MPa": 131.03925323486328, 
+      "sigma_fillet_loaded_MPa": 145.36951446533203, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 72.84799911043085, 
+      "sigma_fillet_preload_MPa": 128.15691757202148, 
+      "u_r_mm": -0.19096230755270416, 
+      "theta_deg": 118.13, 
+      "sigma_rim_vm_MPa": 79.202880859375, 
+      "sigma_fillet_loaded_MPa": 147.9791374206543, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 99.32286060205143, 
+      "sigma_fillet_preload_MPa": 133.56514739990234, 
+      "u_r_mm": -0.16220754875746177, 
+      "theta_deg": 120.94, 
+      "sigma_rim_vm_MPa": 111.71632385253906, 
+      "sigma_fillet_loaded_MPa": 154.29800415039062, 
+      "cpress_MPa": 1.2279560565948486
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 76.88638146719711, 
+      "sigma_fillet_preload_MPa": 138.13702774047852, 
+      "u_r_mm": -0.13085867881458862, 
+      "theta_deg": 123.75, 
+      "sigma_rim_vm_MPa": 96.21102142333984, 
+      "sigma_fillet_loaded_MPa": 159.46118545532227, 
+      "cpress_MPa": 7.6072797775268555
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 74.8225572399163, 
+      "sigma_fillet_preload_MPa": 141.78655242919922, 
+      "u_r_mm": -0.09837636776929107, 
+      "theta_deg": 126.56, 
+      "sigma_rim_vm_MPa": 83.81915664672852, 
+      "sigma_fillet_loaded_MPa": 163.42885208129883, 
+      "cpress_MPa": 5.032992839813232
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 49.99007558783771, 
+      "sigma_fillet_preload_MPa": 144.44927215576172, 
+      "u_r_mm": -0.0650586980794543, 
+      "theta_deg": 129.37, 
+      "sigma_rim_vm_MPa": 62.14255332946777, 
+      "sigma_fillet_loaded_MPa": 157.2499008178711, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 81.31941714711155, 
+      "sigma_fillet_preload_MPa": 143.6135139465332, 
+      "u_r_mm": -0.064953740883058, 
+      "theta_deg": 129.38, 
+      "sigma_rim_vm_MPa": 92.92746353149414, 
+      "sigma_fillet_loaded_MPa": 166.17157363891602, 
+      "cpress_MPa": 4.311805725097656
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 83.38362491939827, 
+      "sigma_fillet_preload_MPa": 146.08045959472656, 
+      "u_r_mm": -0.030963182539209315, 
+      "theta_deg": 132.19, 
+      "sigma_rim_vm_MPa": 94.46522903442383, 
+      "sigma_fillet_loaded_MPa": 167.6705322265625, 
+      "cpress_MPa": 5.229884624481201
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 88.14090967178345, 
+      "sigma_fillet_preload_MPa": 146.65423965454102, 
+      "u_r_mm": 0.003302066496228451, 
+      "theta_deg": 135.0, 
+      "sigma_rim_vm_MPa": 98.0508041381836, 
+      "sigma_fillet_loaded_MPa": 167.91852188110352, 
+      "cpress_MPa": 5.868678092956543
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 107.96441803120906, 
+      "sigma_fillet_preload_MPa": 146.1627426147461, 
+      "u_r_mm": 0.03754575805598043, 
+      "theta_deg": 137.81, 
+      "sigma_rim_vm_MPa": 112.63946914672852, 
+      "sigma_fillet_loaded_MPa": 166.91971588134766, 
+      "cpress_MPa": 6.513628959655762
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 119.02145347895427, 
+      "sigma_fillet_preload_MPa": 143.9267921447754, 
+      "u_r_mm": 0.07143154811617812, 
+      "theta_deg": 140.62, 
+      "sigma_rim_vm_MPa": 120.92296981811523, 
+      "sigma_fillet_loaded_MPa": 164.6896743774414, 
+      "cpress_MPa": 7.185588836669922
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 127.34747044341603, 
+      "sigma_fillet_preload_MPa": 144.61620712280273, 
+      "u_r_mm": 0.07130450416378045, 
+      "theta_deg": 140.63, 
+      "sigma_rim_vm_MPa": 130.9087677001953, 
+      "sigma_fillet_loaded_MPa": 155.965087890625, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 145.76865393195726, 
+      "sigma_fillet_preload_MPa": 142.04315567016602, 
+      "u_r_mm": 0.10454724293090885, 
+      "theta_deg": 143.44, 
+      "sigma_rim_vm_MPa": 148.26190185546875, 
+      "sigma_fillet_loaded_MPa": 161.25625610351562, 
+      "cpress_MPa": 7.8619160652160645
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 163.8437349842352, 
+      "sigma_fillet_preload_MPa": 138.49098587036133, 
+      "u_r_mm": 0.1366592972816912, 
+      "theta_deg": 146.25, 
+      "sigma_rim_vm_MPa": 165.45844268798828, 
+      "sigma_fillet_loaded_MPa": 156.66016006469727, 
+      "cpress_MPa": 8.537445068359375
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 181.29462100573082, 
+      "sigma_fillet_preload_MPa": 134.02722930908203, 
+      "u_r_mm": 0.1674389690973883, 
+      "theta_deg": 149.06, 
+      "sigma_rim_vm_MPa": 182.10453033447266, 
+      "sigma_fillet_loaded_MPa": 150.9540557861328, 
+      "cpress_MPa": 9.202666282653809
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 132.28196166838623, 
+      "sigma_fillet_preload_MPa": 128.74106979370117, 
+      "u_r_mm": 0.19665106556305345, 
+      "theta_deg": 151.87, 
+      "sigma_rim_vm_MPa": 136.0300521850586, 
+      "sigma_fillet_loaded_MPa": 144.20166397094727, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 197.94017443347087, 
+      "sigma_fillet_preload_MPa": 127.52630615234375, 
+      "u_r_mm": 0.19658087881308384, 
+      "theta_deg": 151.88, 
+      "sigma_rim_vm_MPa": 198.03089141845703, 
+      "sigma_fillet_loaded_MPa": 141.8291244506836, 
+      "cpress_MPa": 9.849328994750977
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 213.6319324832314, 
+      "sigma_fillet_preload_MPa": 122.74605941772461, 
+      "u_r_mm": 0.22385026285498388, 
+      "theta_deg": 154.69, 
+      "sigma_rim_vm_MPa": 213.06914520263672, 
+      "sigma_fillet_loaded_MPa": 136.47958755493164, 
+      "cpress_MPa": 10.473485946655273
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 228.16788785738217, 
+      "sigma_fillet_preload_MPa": 116.18399047851562, 
+      "u_r_mm": 0.24894495153840443, 
+      "theta_deg": 157.5, 
+      "sigma_rim_vm_MPa": 227.02072143554688, 
+      "sigma_fillet_loaded_MPa": 127.87407493591309, 
+      "cpress_MPa": 11.062579154968262
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 241.3267764647265, 
+      "sigma_fillet_preload_MPa": 109.34360694885254, 
+      "u_r_mm": 0.2716394364288018, 
+      "theta_deg": 160.31, 
+      "sigma_rim_vm_MPa": 239.64556884765625, 
+      "sigma_fillet_loaded_MPa": 118.48438262939453, 
+      "cpress_MPa": 11.601482391357422
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 253.09796728324946, 
+      "sigma_fillet_preload_MPa": 102.39252853393555, 
+      "u_r_mm": 0.2917175625032613, 
+      "theta_deg": 163.12, 
+      "sigma_rim_vm_MPa": 250.9715118408203, 
+      "sigma_fillet_loaded_MPa": 112.73759078979492, 
+      "cpress_MPa": 12.131829261779785
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 188.75494656867252, 
+      "sigma_fillet_preload_MPa": 102.10137939453125, 
+      "u_r_mm": 0.29172785411578844, 
+      "theta_deg": 163.13, 
+      "sigma_rim_vm_MPa": 189.6105079650879, 
+      "sigma_fillet_loaded_MPa": 112.5070972442627, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 262.8447975408134, 
+      "sigma_fillet_preload_MPa": 95.5441722869873, 
+      "u_r_mm": 0.30899574209814384, 
+      "theta_deg": 165.94, 
+      "sigma_rim_vm_MPa": 260.33270263671875, 
+      "sigma_fillet_loaded_MPa": 107.65679931640625, 
+      "cpress_MPa": 12.584112167358398
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 270.09960673446545, 
+      "sigma_fillet_preload_MPa": 91.55992698669434, 
+      "u_r_mm": 0.32331729912202534, 
+      "theta_deg": 168.75, 
+      "sigma_rim_vm_MPa": 267.2600860595703, 
+      "sigma_fillet_loaded_MPa": 102.86630439758301, 
+      "cpress_MPa": 12.572648048400879
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 276.38342408806, 
+      "sigma_fillet_preload_MPa": 88.92758369445801, 
+      "u_r_mm": 0.33459363012022425, 
+      "theta_deg": 171.56, 
+      "sigma_rim_vm_MPa": 273.3386993408203, 
+      "sigma_fillet_loaded_MPa": 98.28085517883301, 
+      "cpress_MPa": 13.382339477539062
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 281.8096930396067, 
+      "sigma_fillet_preload_MPa": 86.3047103881836, 
+      "u_r_mm": 0.34271524853580243, 
+      "theta_deg": 174.37, 
+      "sigma_rim_vm_MPa": 278.6022186279297, 
+      "sigma_fillet_loaded_MPa": 92.76726150512695, 
+      "cpress_MPa": 13.421965599060059
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 208.21422632993188, 
+      "sigma_fillet_preload_MPa": 86.91663360595703, 
+      "u_r_mm": 0.3427712194364802, 
+      "theta_deg": 174.38, 
+      "sigma_rim_vm_MPa": 208.5771369934082, 
+      "sigma_fillet_loaded_MPa": 94.05312728881836, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 284.89870830138335, 
+      "sigma_fillet_preload_MPa": 85.65349578857422, 
+      "u_r_mm": 0.3476538964498954, 
+      "theta_deg": 177.19, 
+      "sigma_rim_vm_MPa": 281.59266662597656, 
+      "sigma_fillet_loaded_MPa": 90.3350944519043, 
+      "cpress_MPa": 13.591113090515137
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 285.7413024902344, 
+      "sigma_fillet_preload_MPa": 85.22260665893555, 
+      "u_r_mm": 0.34929617643356325, 
+      "theta_deg": 180.0, 
+      "sigma_rim_vm_MPa": 282.3795166015625, 
+      "sigma_fillet_loaded_MPa": 87.26621437072754, 
+      "cpress_MPa": 13.665225982666016
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 284.89870830138335, 
+      "sigma_fillet_preload_MPa": 85.65349578857422, 
+      "u_r_mm": 0.3476538964498954, 
+      "theta_deg": 182.81, 
+      "sigma_rim_vm_MPa": 281.59266662597656, 
+      "sigma_fillet_loaded_MPa": 84.95876884460449, 
+      "cpress_MPa": 13.6542387008667
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 208.2142263302182, 
+      "sigma_fillet_preload_MPa": 86.91663360595703, 
+      "u_r_mm": 0.3427712194364802, 
+      "theta_deg": 185.62, 
+      "sigma_rim_vm_MPa": 208.5771369934082, 
+      "sigma_fillet_loaded_MPa": 83.48354530334473, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 281.8096930396067, 
+      "sigma_fillet_preload_MPa": 86.3047103881836, 
+      "u_r_mm": 0.34271524853580243, 
+      "theta_deg": 185.63, 
+      "sigma_rim_vm_MPa": 278.6022186279297, 
+      "sigma_fillet_loaded_MPa": 82.97981834411621, 
+      "cpress_MPa": 13.55841064453125
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 276.38342408806, 
+      "sigma_fillet_preload_MPa": 88.92758369445801, 
+      "u_r_mm": 0.33459363012022425, 
+      "theta_deg": 188.44, 
+      "sigma_rim_vm_MPa": 273.3386993408203, 
+      "sigma_fillet_loaded_MPa": 82.85770606994629, 
+      "cpress_MPa": 13.370146751403809
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 270.09960673446545, 
+      "sigma_fillet_preload_MPa": 91.55992698669434, 
+      "u_r_mm": 0.32331729912202534, 
+      "theta_deg": 191.25, 
+      "sigma_rim_vm_MPa": 267.2600860595703, 
+      "sigma_fillet_loaded_MPa": 84.42211532592773, 
+      "cpress_MPa": 13.26613712310791
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 262.8447975408134, 
+      "sigma_fillet_preload_MPa": 95.5441722869873, 
+      "u_r_mm": 0.30899574209814384, 
+      "theta_deg": 194.06, 
+      "sigma_rim_vm_MPa": 260.33270263671875, 
+      "sigma_fillet_loaded_MPa": 90.03402709960938, 
+      "cpress_MPa": 12.594444274902344
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 188.75494656867252, 
+      "sigma_fillet_preload_MPa": 102.10137939453125, 
+      "u_r_mm": 0.2917278541147324, 
+      "theta_deg": 196.87, 
+      "sigma_rim_vm_MPa": 189.6105079650879, 
+      "sigma_fillet_loaded_MPa": 94.51912307739258, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 253.09796728324946, 
+      "sigma_fillet_preload_MPa": 102.39252853393555, 
+      "u_r_mm": 0.2917175625032613, 
+      "theta_deg": 196.88, 
+      "sigma_rim_vm_MPa": 250.9715118408203, 
+      "sigma_fillet_loaded_MPa": 96.24993324279785, 
+      "cpress_MPa": 12.357685089111328
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 241.3267764647265, 
+      "sigma_fillet_preload_MPa": 109.34360694885254, 
+      "u_r_mm": 0.27163943642684085, 
+      "theta_deg": 199.69, 
+      "sigma_rim_vm_MPa": 239.64556884765625, 
+      "sigma_fillet_loaded_MPa": 102.71616172790527, 
+      "cpress_MPa": 12.004987716674805
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 228.16788785738217, 
+      "sigma_fillet_preload_MPa": 116.18399047851562, 
+      "u_r_mm": 0.24894495153840443, 
+      "theta_deg": 202.5, 
+      "sigma_rim_vm_MPa": 227.02072143554688, 
+      "sigma_fillet_loaded_MPa": 109.13627052307129, 
+      "cpress_MPa": 11.432628631591797
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 213.6319324832314, 
+      "sigma_fillet_preload_MPa": 122.74605941772461, 
+      "u_r_mm": 0.22385026285498388, 
+      "theta_deg": 205.31, 
+      "sigma_rim_vm_MPa": 213.06914520263672, 
+      "sigma_fillet_loaded_MPa": 115.26793098449707, 
+      "cpress_MPa": 10.877306938171387
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 197.94017443347087, 
+      "sigma_fillet_preload_MPa": 127.52630615234375, 
+      "u_r_mm": 0.19658087881308384, 
+      "theta_deg": 208.12, 
+      "sigma_rim_vm_MPa": 198.03089141845703, 
+      "sigma_fillet_loaded_MPa": 117.6502571105957, 
+      "cpress_MPa": 10.282852172851562
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 132.28196166838623, 
+      "sigma_fillet_preload_MPa": 128.74106979370117, 
+      "u_r_mm": 0.19665106556305345, 
+      "theta_deg": 208.13, 
+      "sigma_rim_vm_MPa": 136.0300521850586, 
+      "sigma_fillet_loaded_MPa": 120.91518592834473, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 181.29462100573082, 
+      "sigma_fillet_preload_MPa": 134.02722930908203, 
+      "u_r_mm": 0.1674389690973883, 
+      "theta_deg": 210.94, 
+      "sigma_rim_vm_MPa": 182.10453033447266, 
+      "sigma_fillet_loaded_MPa": 125.92056274414062, 
+      "cpress_MPa": 9.651712417602539
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 163.8437349842352, 
+      "sigma_fillet_preload_MPa": 138.49098587036133, 
+      "u_r_mm": 0.1366592972816912, 
+      "theta_deg": 213.75, 
+      "sigma_rim_vm_MPa": 165.45844268798828, 
+      "sigma_fillet_loaded_MPa": 130.15877532958984, 
+      "cpress_MPa": 9.008838653564453
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 145.76865393195726, 
+      "sigma_fillet_preload_MPa": 142.04315567016602, 
+      "u_r_mm": 0.10454724293090885, 
+      "theta_deg": 216.56, 
+      "sigma_rim_vm_MPa": 148.26190185546875, 
+      "sigma_fillet_loaded_MPa": 133.53204727172852, 
+      "cpress_MPa": 8.338069915771484
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 127.34747044341603, 
+      "sigma_fillet_preload_MPa": 144.61620712280273, 
+      "u_r_mm": 0.07130450416378045, 
+      "theta_deg": 219.37, 
+      "sigma_rim_vm_MPa": 130.9087677001953, 
+      "sigma_fillet_loaded_MPa": 134.8429946899414, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 119.02145460035662, 
+      "sigma_fillet_preload_MPa": 143.9267921447754, 
+      "u_r_mm": 0.07143154811617812, 
+      "theta_deg": 219.38, 
+      "sigma_rim_vm_MPa": 120.92297172546387, 
+      "sigma_fillet_loaded_MPa": 135.9668197631836, 
+      "cpress_MPa": 7.675129413604736
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 107.96441803120906, 
+      "sigma_fillet_preload_MPa": 146.1627426147461, 
+      "u_r_mm": 0.03754575805598043, 
+      "theta_deg": 222.19, 
+      "sigma_rim_vm_MPa": 112.63946914672852, 
+      "sigma_fillet_loaded_MPa": 137.4117774963379, 
+      "cpress_MPa": 7.000366687774658
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 88.14091444015503, 
+      "sigma_fillet_preload_MPa": 146.65423965454102, 
+      "u_r_mm": 0.003302066496228451, 
+      "theta_deg": 225.0, 
+      "sigma_rim_vm_MPa": 98.0508041381836, 
+      "sigma_fillet_loaded_MPa": 137.8365821838379, 
+      "cpress_MPa": 6.342438220977783
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 83.38362172175275, 
+      "sigma_fillet_preload_MPa": 146.08045959472656, 
+      "u_r_mm": -0.030963182539209315, 
+      "theta_deg": 227.81, 
+      "sigma_rim_vm_MPa": 94.46522521972656, 
+      "sigma_fillet_loaded_MPa": 137.2310791015625, 
+      "cpress_MPa": 5.721104145050049
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 81.31942657390721, 
+      "sigma_fillet_preload_MPa": 143.6135139465332, 
+      "u_r_mm": -0.064953740883058, 
+      "theta_deg": 230.62, 
+      "sigma_rim_vm_MPa": 92.9274673461914, 
+      "sigma_fillet_loaded_MPa": 135.60541534423828, 
+      "cpress_MPa": 5.046173095703125
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 49.990072469753, 
+      "sigma_fillet_preload_MPa": 144.44927215576172, 
+      "u_r_mm": -0.0650586980794543, 
+      "theta_deg": 230.63, 
+      "sigma_rim_vm_MPa": 62.14254951477051, 
+      "sigma_fillet_loaded_MPa": 134.62414169311523, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 74.82255057478207, 
+      "sigma_fillet_preload_MPa": 141.78655242919922, 
+      "u_r_mm": -0.09837636776929107, 
+      "theta_deg": 233.44, 
+      "sigma_rim_vm_MPa": 83.81915283203125, 
+      "sigma_fillet_loaded_MPa": 132.9900894165039, 
+      "cpress_MPa": 3.784909725189209
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 76.88637985420797, 
+      "sigma_fillet_preload_MPa": 138.13702774047852, 
+      "u_r_mm": -0.13085867881458862, 
+      "theta_deg": 236.25, 
+      "sigma_rim_vm_MPa": 96.21102523803711, 
+      "sigma_fillet_loaded_MPa": 129.43682670593262, 
+      "cpress_MPa": 8.14315128326416
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 99.32286047602261, 
+      "sigma_fillet_preload_MPa": 133.56514739990234, 
+      "u_r_mm": -0.16220754875746177, 
+      "theta_deg": 239.06, 
+      "sigma_rim_vm_MPa": 111.71632766723633, 
+      "sigma_fillet_loaded_MPa": 125.02004623413086, 
+      "cpress_MPa": 1.9292000532150269
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 72.84799918990109, 
+      "sigma_fillet_preload_MPa": 128.15691757202148, 
+      "u_r_mm": -0.19096230755270416, 
+      "theta_deg": 241.87, 
+      "sigma_rim_vm_MPa": 79.20287895202637, 
+      "sigma_fillet_loaded_MPa": 119.83878326416016, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 123.56831645546427, 
+      "sigma_fillet_preload_MPa": 127.14466094970703, 
+      "u_r_mm": -0.19098964354636694, 
+      "theta_deg": 241.88, 
+      "sigma_rim_vm_MPa": 131.03925323486328, 
+      "sigma_fillet_loaded_MPa": 117.14072227478027, 
+      "cpress_MPa": 0.09983821958303452
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 125.8370301959944, 
+      "sigma_fillet_preload_MPa": 122.02274513244629, 
+      "u_r_mm": -0.21607404073254816, 
+      "theta_deg": 244.69, 
+      "sigma_rim_vm_MPa": 128.3570556640625, 
+      "sigma_fillet_loaded_MPa": 114.01997566223145, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 116.85166469292733, 
+      "sigma_fillet_preload_MPa": 115.30165672302246, 
+      "u_r_mm": -0.23704086024362056, 
+      "theta_deg": 247.5, 
+      "sigma_rim_vm_MPa": 117.19424438476562, 
+      "sigma_fillet_loaded_MPa": 107.72311592102051, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 100.07108297080468, 
+      "sigma_fillet_preload_MPa": 108.16709327697754, 
+      "u_r_mm": -0.25388676693347756, 
+      "theta_deg": 250.31, 
+      "sigma_rim_vm_MPa": 99.33192825317383, 
+      "sigma_fillet_loaded_MPa": 101.14657783508301, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 86.59102544592818, 
+      "sigma_fillet_preload_MPa": 100.83827590942383, 
+      "u_r_mm": -0.266903652806562, 
+      "theta_deg": 253.12, 
+      "sigma_rim_vm_MPa": 86.1742172241211, 
+      "sigma_fillet_loaded_MPa": 94.53568458557129, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 4.595390390321848, 
+      "sigma_fillet_preload_MPa": 100.83520317077637, 
+      "u_r_mm": -0.26691570973723056, 
+      "theta_deg": 253.13, 
+      "sigma_rim_vm_MPa": 6.629492104053497, 
+      "sigma_fillet_loaded_MPa": 93.09214973449707, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 73.33874072999049, 
+      "sigma_fillet_preload_MPa": 93.85079383850098, 
+      "u_r_mm": -0.2765706011530977, 
+      "theta_deg": 255.94, 
+      "sigma_rim_vm_MPa": 73.25289154052734, 
+      "sigma_fillet_loaded_MPa": 88.19096374511719, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 59.16330993128289, 
+      "sigma_fillet_preload_MPa": 89.76799964904785, 
+      "u_r_mm": -0.28343850170764, 
+      "theta_deg": 258.75, 
+      "sigma_rim_vm_MPa": 59.43294906616211, 
+      "sigma_fillet_loaded_MPa": 82.47200393676758, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 46.03463758588428, 
+      "sigma_fillet_preload_MPa": 86.26598739624023, 
+      "u_r_mm": -0.2880729304241936, 
+      "theta_deg": 261.56, 
+      "sigma_rim_vm_MPa": 46.54183387756348, 
+      "sigma_fillet_loaded_MPa": 80.4926586151123, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 35.54295088486417, 
+      "sigma_fillet_preload_MPa": 83.17414665222168, 
+      "u_r_mm": -0.29097882237441874, 
+      "theta_deg": 264.37, 
+      "sigma_rim_vm_MPa": 36.028377532958984, 
+      "sigma_fillet_loaded_MPa": 80.23437881469727, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 16.17827607413706, 
+      "sigma_fillet_preload_MPa": 83.51300048828125, 
+      "u_r_mm": -0.2909802125556673, 
+      "theta_deg": 264.38, 
+      "sigma_rim_vm_MPa": 17.05729341506958, 
+      "sigma_fillet_loaded_MPa": 80.53953742980957, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 28.789927759090947, 
+      "sigma_fillet_preload_MPa": 81.74762344360352, 
+      "u_r_mm": -0.29255440240032116, 
+      "theta_deg": 267.19, 
+      "sigma_rim_vm_MPa": 29.077258110046387, 
+      "sigma_fillet_loaded_MPa": 81.73629570007324, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 26.468748092651367, 
+      "sigma_fillet_preload_MPa": 81.13877487182617, 
+      "u_r_mm": -0.293050616979599, 
+      "theta_deg": 270.0, 
+      "sigma_rim_vm_MPa": 26.626089096069336, 
+      "sigma_fillet_loaded_MPa": 84.09319877624512, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 28.789927764789716, 
+      "sigma_fillet_preload_MPa": 81.74762344360352, 
+      "u_r_mm": -0.29255440239978564, 
+      "theta_deg": 272.81, 
+      "sigma_rim_vm_MPa": 29.077258110046387, 
+      "sigma_fillet_loaded_MPa": 87.52294921875, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 16.178276073564415, 
+      "sigma_fillet_preload_MPa": 83.51300048828125, 
+      "u_r_mm": -0.29098021255531076, 
+      "theta_deg": 275.62, 
+      "sigma_rim_vm_MPa": 17.05729341506958, 
+      "sigma_fillet_loaded_MPa": 91.84824562072754, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 35.54295088486417, 
+      "sigma_fillet_preload_MPa": 83.17414665222168, 
+      "u_r_mm": -0.2909788223740027, 
+      "theta_deg": 275.63, 
+      "sigma_rim_vm_MPa": 36.028377532958984, 
+      "sigma_fillet_loaded_MPa": 90.63634490966797, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 46.03463758588428, 
+      "sigma_fillet_preload_MPa": 86.26598739624023, 
+      "u_r_mm": -0.2880729304230059, 
+      "theta_deg": 278.44, 
+      "sigma_rim_vm_MPa": 46.54183387756348, 
+      "sigma_fillet_loaded_MPa": 96.83687973022461, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 59.16330993241717, 
+      "sigma_fillet_preload_MPa": 89.76799964904785, 
+      "u_r_mm": -0.2834385017030977, 
+      "theta_deg": 281.25, 
+      "sigma_rim_vm_MPa": 59.43294906616211, 
+      "sigma_fillet_loaded_MPa": 102.23819923400879, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 73.33874073175, 
+      "sigma_fillet_preload_MPa": 93.85079383850098, 
+      "u_r_mm": -0.27657060115168336, 
+      "theta_deg": 284.06, 
+      "sigma_rim_vm_MPa": 73.25289154052734, 
+      "sigma_fillet_loaded_MPa": 107.89680480957031, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 4.595389546183574, 
+      "sigma_fillet_preload_MPa": 100.83520317077637, 
+      "u_r_mm": -0.2669157097372305, 
+      "theta_deg": 286.87, 
+      "sigma_rim_vm_MPa": 6.629491150379181, 
+      "sigma_fillet_loaded_MPa": 113.3423843383789, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 86.5910254459282, 
+      "sigma_fillet_preload_MPa": 100.83827590942383, 
+      "u_r_mm": -0.26690365280656203, 
+      "theta_deg": 286.88, 
+      "sigma_rim_vm_MPa": 86.1742172241211, 
+      "sigma_fillet_loaded_MPa": 113.8161392211914, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 100.0710829708047, 
+      "sigma_fillet_preload_MPa": 108.16709327697754, 
+      "u_r_mm": -0.25388676693347756, 
+      "theta_deg": 289.69, 
+      "sigma_rim_vm_MPa": 99.33192825317383, 
+      "sigma_fillet_loaded_MPa": 122.68762588500977, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 116.85166455326494, 
+      "sigma_fillet_preload_MPa": 115.30165672302246, 
+      "u_r_mm": -0.23704086024362056, 
+      "theta_deg": 292.5, 
+      "sigma_rim_vm_MPa": 117.19424438476562, 
+      "sigma_fillet_loaded_MPa": 132.09963607788086, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 125.83702967298981, 
+      "sigma_fillet_preload_MPa": 122.02274513244629, 
+      "u_r_mm": -0.21607404073254816, 
+      "theta_deg": 295.31, 
+      "sigma_rim_vm_MPa": 128.3570556640625, 
+      "sigma_fillet_loaded_MPa": 140.55783081054688, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 123.56831624354368, 
+      "sigma_fillet_preload_MPa": 127.14466094970703, 
+      "u_r_mm": -0.1909896435463669, 
+      "theta_deg": 298.12, 
+      "sigma_rim_vm_MPa": 131.03925323486328, 
+      "sigma_fillet_loaded_MPa": 145.36951446533203, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 72.84799911043086, 
+      "sigma_fillet_preload_MPa": 128.15691757202148, 
+      "u_r_mm": -0.19096230755270413, 
+      "theta_deg": 298.13, 
+      "sigma_rim_vm_MPa": 79.202880859375, 
+      "sigma_fillet_loaded_MPa": 147.9791374206543, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 99.32286060205143, 
+      "sigma_fillet_preload_MPa": 133.56514739990234, 
+      "u_r_mm": -0.16220754875746177, 
+      "theta_deg": 300.94, 
+      "sigma_rim_vm_MPa": 111.71632385253906, 
+      "sigma_fillet_loaded_MPa": 154.29800415039062, 
+      "cpress_MPa": 1.2279560565948486
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 76.88638146719711, 
+      "sigma_fillet_preload_MPa": 138.13702774047852, 
+      "u_r_mm": -0.13085867881458865, 
+      "theta_deg": 303.75, 
+      "sigma_rim_vm_MPa": 96.21102142333984, 
+      "sigma_fillet_loaded_MPa": 159.46118545532227, 
+      "cpress_MPa": 7.6072797775268555
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 74.82255723991632, 
+      "sigma_fillet_preload_MPa": 141.78655242919922, 
+      "u_r_mm": -0.09837636776929107, 
+      "theta_deg": 306.56, 
+      "sigma_rim_vm_MPa": 83.81915664672852, 
+      "sigma_fillet_loaded_MPa": 163.42885208129883, 
+      "cpress_MPa": 5.032992839813232
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 49.99007558783771, 
+      "sigma_fillet_preload_MPa": 144.44927215576172, 
+      "u_r_mm": -0.06505869807945433, 
+      "theta_deg": 309.37, 
+      "sigma_rim_vm_MPa": 62.14255332946777, 
+      "sigma_fillet_loaded_MPa": 157.2499008178711, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 81.31941714711155, 
+      "sigma_fillet_preload_MPa": 143.6135139465332, 
+      "u_r_mm": -0.064953740883058, 
+      "theta_deg": 309.38, 
+      "sigma_rim_vm_MPa": 92.92746353149414, 
+      "sigma_fillet_loaded_MPa": 166.17157363891602, 
+      "cpress_MPa": 4.311805725097656
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 83.38362491939827, 
+      "sigma_fillet_preload_MPa": 146.08045959472656, 
+      "u_r_mm": -0.030963182539209315, 
+      "theta_deg": 312.19, 
+      "sigma_rim_vm_MPa": 94.46522903442383, 
+      "sigma_fillet_loaded_MPa": 167.6705322265625, 
+      "cpress_MPa": 5.229884624481201
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 88.14090967178345, 
+      "sigma_fillet_preload_MPa": 146.65423965454102, 
+      "u_r_mm": 0.0033020664962284786, 
+      "theta_deg": 315.0, 
+      "sigma_rim_vm_MPa": 98.0508041381836, 
+      "sigma_fillet_loaded_MPa": 167.91852188110352, 
+      "cpress_MPa": 5.868678092956543
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 107.96441803120906, 
+      "sigma_fillet_preload_MPa": 146.1627426147461, 
+      "u_r_mm": 0.03754575805598043, 
+      "theta_deg": 317.81, 
+      "sigma_rim_vm_MPa": 112.63946914672852, 
+      "sigma_fillet_loaded_MPa": 166.91971588134766, 
+      "cpress_MPa": 6.513628959655762
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 119.0214534789543, 
+      "sigma_fillet_preload_MPa": 143.9267921447754, 
+      "u_r_mm": 0.07143154811617813, 
+      "theta_deg": 320.62, 
+      "sigma_rim_vm_MPa": 120.92296981811523, 
+      "sigma_fillet_loaded_MPa": 164.6896743774414, 
+      "cpress_MPa": 7.185588836669922
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 127.34747044341601, 
+      "sigma_fillet_preload_MPa": 144.61620712280273, 
+      "u_r_mm": 0.07130450416378041, 
+      "theta_deg": 320.63, 
+      "sigma_rim_vm_MPa": 130.9087677001953, 
+      "sigma_fillet_loaded_MPa": 155.965087890625, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 145.76865393195726, 
+      "sigma_fillet_preload_MPa": 142.04315567016602, 
+      "u_r_mm": 0.10454724293090885, 
+      "theta_deg": 323.44, 
+      "sigma_rim_vm_MPa": 148.26190185546875, 
+      "sigma_fillet_loaded_MPa": 161.25625610351562, 
+      "cpress_MPa": 7.8619160652160645
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 163.8437349842352, 
+      "sigma_fillet_preload_MPa": 138.49098587036133, 
+      "u_r_mm": 0.1366592972816912, 
+      "theta_deg": 326.25, 
+      "sigma_rim_vm_MPa": 165.45844268798828, 
+      "sigma_fillet_loaded_MPa": 156.66016006469727, 
+      "cpress_MPa": 8.537445068359375
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 181.29462100573085, 
+      "sigma_fillet_preload_MPa": 134.02722930908203, 
+      "u_r_mm": 0.16743896909738826, 
+      "theta_deg": 329.06, 
+      "sigma_rim_vm_MPa": 182.10453033447266, 
+      "sigma_fillet_loaded_MPa": 150.9540557861328, 
+      "cpress_MPa": 9.202666282653809
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 132.28196166838623, 
+      "sigma_fillet_preload_MPa": 128.74106979370117, 
+      "u_r_mm": 0.19665106556305348, 
+      "theta_deg": 331.87, 
+      "sigma_rim_vm_MPa": 136.0300521850586, 
+      "sigma_fillet_loaded_MPa": 144.20166397094727, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 197.94017443347087, 
+      "sigma_fillet_preload_MPa": 127.52630615234375, 
+      "u_r_mm": 0.19658087881308384, 
+      "theta_deg": 331.88, 
+      "sigma_rim_vm_MPa": 198.03089141845703, 
+      "sigma_fillet_loaded_MPa": 141.8291244506836, 
+      "cpress_MPa": 9.849328994750977
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 213.63193248323137, 
+      "sigma_fillet_preload_MPa": 122.74605941772461, 
+      "u_r_mm": 0.22385026285498388, 
+      "theta_deg": 334.69, 
+      "sigma_rim_vm_MPa": 213.06914520263672, 
+      "sigma_fillet_loaded_MPa": 136.47958755493164, 
+      "cpress_MPa": 10.473485946655273
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 228.16788785738214, 
+      "sigma_fillet_preload_MPa": 116.18399047851562, 
+      "u_r_mm": 0.24894495153840443, 
+      "theta_deg": 337.5, 
+      "sigma_rim_vm_MPa": 227.02072143554688, 
+      "sigma_fillet_loaded_MPa": 127.87407493591309, 
+      "cpress_MPa": 11.062579154968262
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 241.32677646472652, 
+      "sigma_fillet_preload_MPa": 109.34360694885254, 
+      "u_r_mm": 0.2716394364288018, 
+      "theta_deg": 340.31, 
+      "sigma_rim_vm_MPa": 239.64556884765625, 
+      "sigma_fillet_loaded_MPa": 118.48438262939453, 
+      "cpress_MPa": 11.601482391357422
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 253.09796728324943, 
+      "sigma_fillet_preload_MPa": 102.39252853393555, 
+      "u_r_mm": 0.2917175625032613, 
+      "theta_deg": 343.12, 
+      "sigma_rim_vm_MPa": 250.9715118408203, 
+      "sigma_fillet_loaded_MPa": 112.73759078979492, 
+      "cpress_MPa": 12.131829261779785
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 188.75494656867255, 
+      "sigma_fillet_preload_MPa": 102.10137939453125, 
+      "u_r_mm": 0.29172785411578844, 
+      "theta_deg": 343.13, 
+      "sigma_rim_vm_MPa": 189.6105079650879, 
+      "sigma_fillet_loaded_MPa": 112.5070972442627, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 262.8447975408134, 
+      "sigma_fillet_preload_MPa": 95.5441722869873, 
+      "u_r_mm": 0.30899574209814384, 
+      "theta_deg": 345.94, 
+      "sigma_rim_vm_MPa": 260.33270263671875, 
+      "sigma_fillet_loaded_MPa": 107.65679931640625, 
+      "cpress_MPa": 12.584112167358398
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 270.09960673446545, 
+      "sigma_fillet_preload_MPa": 91.55992698669434, 
+      "u_r_mm": 0.32331729912202534, 
+      "theta_deg": 348.75, 
+      "sigma_rim_vm_MPa": 267.2600860595703, 
+      "sigma_fillet_loaded_MPa": 102.86630439758301, 
+      "cpress_MPa": 12.572648048400879
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 276.38342408806, 
+      "sigma_fillet_preload_MPa": 88.92758369445801, 
+      "u_r_mm": 0.33459363012022425, 
+      "theta_deg": 351.56, 
+      "sigma_rim_vm_MPa": 273.3386993408203, 
+      "sigma_fillet_loaded_MPa": 98.28085517883301, 
+      "cpress_MPa": 13.382339477539062
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 281.8096930396067, 
+      "sigma_fillet_preload_MPa": 86.3047103881836, 
+      "u_r_mm": 0.34271524853580243, 
+      "theta_deg": 354.37, 
+      "sigma_rim_vm_MPa": 278.6022186279297, 
+      "sigma_fillet_loaded_MPa": 92.76726150512695, 
+      "cpress_MPa": 13.421965599060059
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 208.21422632993185, 
+      "sigma_fillet_preload_MPa": 86.91663360595703, 
+      "u_r_mm": 0.3427712194364802, 
+      "theta_deg": 354.38, 
+      "sigma_rim_vm_MPa": 208.5771369934082, 
+      "sigma_fillet_loaded_MPa": 94.05312728881836, 
+      "cpress_MPa": 0.0
+    }, 
+    {
+      "sigma_rim_hoop_MPa": 284.8987083013833, 
+      "sigma_fillet_preload_MPa": 85.65349578857422, 
+      "u_r_mm": 0.3476538964498954, 
+      "theta_deg": 357.19, 
+      "sigma_rim_vm_MPa": 281.59266662597656, 
+      "sigma_fillet_loaded_MPa": 90.3350944519043, 
+      "cpress_MPa": 13.591113090515137
+    }
+  ], 
+  "step1_preload": {
+    "sigma_rim_bending_max_MPa": 109.79516099359945, 
+    "u_r_min_mm": -0.2930518090724945, 
+    "cpress_max_MPa": 13.975421905517578, 
+    "sigma_rim_bending_theta0_MPa": 75.92462921142578, 
+    "sigma_rim_vm_max_MPa": 282.3795166015625, 
+    "sigma_vm_fillet_max_MPa": 146.65423965454102, 
+    "u_r_max_mm": 0.3493923544883728, 
+    "sigma_rim_bending_cos2th_MPa": 60.349815261556415, 
+    "sigma_vm_global_max_MPa": 353.29017639160156, 
+    "sigma_rim_hoop_max_MPa": 285.7413024902344
+  }
+}

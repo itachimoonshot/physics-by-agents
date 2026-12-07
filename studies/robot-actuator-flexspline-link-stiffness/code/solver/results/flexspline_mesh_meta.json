@@ -1,0 +1,78 @@
+[
+  {
+    "job": "flexspline_rf1p5_L1",
+    "rf_mm": 1.5,
+    "mesh_level": "L1",
+    "element_type": "C3D8I",
+    "n_theta": 64,
+    "n_wall": 2,
+    "n_fillet_arc": 6,
+    "flex_elements_C3D8I": 3584,
+    "flex_nodes": 5568,
+    "cam_elements_S4R": 640,
+    "markers": {
+      "s_clamp_end": 2,
+      "s_fillet_start": 6,
+      "s_fillet_end": 12,
+      "s_cam_start": 20,
+      "s_rim_end": 28
+    }
+  },
+  {
+    "job": "flexspline_rf1p5_L2",
+    "rf_mm": 1.5,
+    "mesh_level": "L2",
+    "element_type": "C3D8I",
+    "n_theta": 96,
+    "n_wall": 3,
+    "n_fillet_arc": 10,
+    "flex_elements_C3D8I": 12096,
+    "flex_nodes": 16512,
+    "cam_elements_S4R": 1344,
+    "markers": {
+      "s_clamp_end": 2,
+      "s_fillet_start": 8,
+      "s_fillet_end": 18,
+      "s_cam_start": 30,
+      "s_rim_end": 42
+    }
+  },
+  {
+    "job": "flexspline_rf1p5_L3",
+    "rf_mm": 1.5,
+    "mesh_level": "L3",
+    "element_type": "C3D8I",
+    "n_theta": 128,
+    "n_wall": 4,
+    "n_fillet_arc": 16,
+    "flex_elements_C3D8I": 29696,
+    "flex_nodes": 37760,
+    "cam_elements_S4R": 2304,
+    "markers": {
+      "s_clamp_end": 3,
+      "s_fillet_start": 10,
+      "s_fillet_end": 26,
+      "s_cam_start": 42,
+      "s_rim_end": 58
+    }
+  },
+  {
+    "job": "flexspline_rf3p5_L2",
+    "rf_mm": 3.5,
+    "mesh_level": "L2",
+    "element_type": "C3D8I",
+    "n_theta": 96,
+    "n_wall": 3,
+    "n_fillet_arc": 10,
+    "flex_elements_C3D8I": 12096,
+    "flex_nodes": 16512,
+    "cam_elements_S4R": 1344,
+    "markers": {
+      "s_clamp_end": 2,
+      "s_fillet_start": 8,
+      "s_fillet_end": 18,
+      "s_cam_start": 30,
+      "s_rim_end": 42
+    }
+  }
+]

@@ -1,0 +1,121 @@
+{
+  "overall_pass": true,
+  "gates": {
+    "1_hollow_link_cantilever_stiffness": {
+      "pass": true,
+      "threshold_pct": 5.0,
+      "delta_abaqus_mm": 0.3146,
+      "delta_analytical_mm": 0.3137,
+      "error_pct": 0.285,
+      "RF3_equilibrium_error_pct": 0.0
+    },
+    "2_open_rim_ovalization_stress": {
+      "pass": true,
+      "threshold_pct": 15.0,
+      "sigma_rim_bending_cos2th_abaqus_MPa": 74.822,
+      "sigma_rim_bending_theta0_abaqus_MPa": 77.128,
+      "sigma_rim_bending_max_shoulder_MPa": 109.187,
+      "sigma_ring_analytical_MPa": 84.866,
+      "sigma_ring_6etu_R2_context_MPa": 310.917,
+      "diff_pct": 11.835
+    },
+    "3_root_fillet_Kt_correlation": {
+      "pass": true,
+      "threshold_pct": 20.0,
+      "Kt_ratio_abaqus_loaded": 0.9611,
+      "Kt_ratio_peterson_pilkey": 1.0905,
+      "diff_pct": 11.866
+    },
+    "4_mesh_convergence_L2_to_L3": {
+      "pass": true,
+      "threshold_sigma_pct": 3.0,
+      "threshold_ur_pct": 2.0,
+      "L1_sigma_vm_fillet_MPa": 171.472,
+      "L2_sigma_vm_fillet_MPa": 166.765,
+      "L3_sigma_vm_fillet_MPa": 167.919,
+      "shift_sigma_L2_to_L3_pct": 0.687,
+      "L1_u_r_max_mm": 0.34891,
+      "L2_u_r_max_mm": 0.34929,
+      "L3_u_r_max_mm": 0.34939,
+      "shift_ur_L2_to_L3_pct": 0.029
+    }
+  },
+  "deliverables": {
+    "vtu_exports": {
+      "rf1p5_preload": {
+        "exists": true,
+        "valid": true,
+        "num_points": 16512,
+        "num_cells": 12096,
+        "finite": true,
+        "aligned_CAD_mm": true,
+        "bbox_mm": {
+          "x": [
+            -4.5,
+            36.0
+          ],
+          "y": [
+            -30.325,
+            30.325
+          ],
+          "z": [
+            -30.325,
+            30.325
+          ]
+        },
+        "S_Mises_max_MPa": 329.107,
+        "U_mag_max_mm": 0.35471
+      },
+      "rf1p5_loaded": {
+        "exists": true,
+        "valid": true,
+        "num_points": 16512,
+        "num_cells": 12096,
+        "finite": true,
+        "aligned_CAD_mm": true,
+        "bbox_mm": {
+          "x": [
+            -4.5,
+            36.0
+          ],
+          "y": [
+            -30.325,
+            30.325
+          ],
+          "z": [
+            -30.325,
+            30.325
+          ]
+        },
+        "S_Mises_max_MPa": 330.191,
+        "U_mag_max_mm": 0.35482
+      },
+      "rf3p5_loaded": {
+        "exists": true,
+        "valid": true,
+        "num_points": 16512,
+        "num_cells": 12096,
+        "finite": true,
+        "aligned_CAD_mm": true,
+        "bbox_mm": {
+          "x": [
+            -4.5,
+            36.0
+          ],
+          "y": [
+            -30.325,
+            30.325
+          ],
+          "z": [
+            -30.325,
+            30.325
+          ]
+        },
+        "S_Mises_max_MPa": 354.85,
+        "U_mag_max_mm": 0.3549
+      }
+    },
+    "theta_profile_csv_rows": 96,
+    "theta_profile_csv_ok": true
+  }
+}

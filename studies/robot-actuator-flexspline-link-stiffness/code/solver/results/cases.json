@@ -1,0 +1,289 @@
+{
+  "study": "robot-actuator-flexspline-link-stiffness",
+  "solver": "SIMULIA Abaqus 2023 (Standard NLGEOM Surface-to-Surface Contact + C3D8I)",
+  "materials": {
+    "flexspline_4340_steel": {
+      "E_MPa": 205000.0,
+      "nu": 0.29,
+      "sigma_y_MPa": 835.0,
+      "sigma_uts_MPa": 1050.0,
+      "sigma_endurance_MPa": 420.0
+    },
+    "arm_link_Al7075_T6": {
+      "E_MPa": 71700.0,
+      "nu": 0.33
+    }
+  },
+  "link_cantilever_check": {
+    "job": "link_cantilever_check",
+    "element_type": "C3D8I",
+    "num_elements": 2240,
+    "num_nodes": 3457,
+    "P_tip_N": 180.0,
+    "M_root_Nm": 63.0,
+    "section": {
+      "L_mm": 350.0,
+      "OD_mm": 46.0,
+      "ID_mm": 38.0,
+      "A_mm2": 527.7875658030853,
+      "I_mm4": 117432.73339118647,
+      "G_MPa": 26954.88721804511,
+      "kappa_cowper": 0.5407762531008604
+    },
+    "analytical": {
+      "delta_bend_mm": 0.3055252147486747,
+      "delta_shear_mm": 0.008188913122743675,
+      "delta_total_mm": 0.3137141278714184
+    },
+    "abaqus": {
+      "u3_tip_mm": -0.31460714,
+      "delta_link_mm": 0.31460714,
+      "RF3_total_N": 180.0
+    },
+    "errors_pct": {
+      "delta_link_pct": 0.28465792555814823,
+      "RF3_equilibrium_pct": 0.0
+    }
+  },
+  "analytical_flexspline": {
+    "sigma_ring_thin_shell_MPa": 84.866,
+    "sigma_ring_6etu_R2_MPa": 310.917,
+    "Kt_peterson_rf1p5": 1.2439,
+    "Kt_peterson_rf3p5": 1.1406,
+    "Kt_ratio_peterson_1p5_over_3p5": 1.0905
+  },
+  "abaqus_flexspline_jobs": {
+    "flexspline_rf1p5_L1": {
+      "mesh": {
+        "job": "flexspline_rf1p5_L1",
+        "rf_mm": 1.5,
+        "mesh_level": "L1",
+        "element_type": "C3D8I",
+        "n_theta": 64,
+        "n_wall": 2,
+        "n_fillet_arc": 6,
+        "flex_elements_C3D8I": 3584,
+        "flex_nodes": 5568,
+        "cam_elements_S4R": 640,
+        "markers": {
+          "s_clamp_end": 2,
+          "s_fillet_start": 6,
+          "s_fillet_end": 12,
+          "s_cam_start": 20,
+          "s_rim_end": 28
+        }
+      },
+      "step1_preload": {
+        "sigma_rim_bending_max_MPa": 107.04342855244037,
+        "u_r_min_mm": -0.2918802797794342,
+        "cpress_max_MPa": 7.927433490753174,
+        "sigma_rim_bending_theta0_MPa": 79.90882873535156,
+        "sigma_rim_vm_max_MPa": 284.84100341796875,
+        "sigma_vm_fillet_max_MPa": 141.93400192260742,
+        "u_r_max_mm": 0.348906010389328,
+        "sigma_rim_bending_cos2th_MPa": 55.34117507568353,
+        "sigma_vm_global_max_MPa": 288.23535919189453,
+        "sigma_rim_hoop_max_MPa": 293.5770568847656
+      },
+      "step2_loaded_63Nm": {
+        "T_rxn_Nmm": -61042.250748816565,
+        "delta_theta_twist_rad": 0.00025585292353006453,
+        "delta_theta_twist_arcmin": 0.8795575616613653,
+        "cpress_max_MPa": 7.845827579498291,
+        "T_equilibrium_error_pct": 3.1075384939419606,
+        "T_rxn_Nm": -61.04225074881656,
+        "k_flex_Nm_rad": 246235.21643127542,
+        "sigma_vm_global_max_MPa": 288.9439811706543,
+        "sigma_vm_fillet_max_MPa": 171.47240829467773
+      }
+    },
+    "flexspline_rf1p5_L2": {
+      "mesh": {
+        "job": "flexspline_rf1p5_L2",
+        "rf_mm": 1.5,
+        "mesh_level": "L2",
+        "element_type": "C3D8I",
+        "n_theta": 96,
+        "n_wall": 3,
+        "n_fillet_arc": 10,
+        "flex_elements_C3D8I": 12096,
+        "flex_nodes": 16512,
+        "cam_elements_S4R": 1344,
+        "markers": {
+          "s_clamp_end": 2,
+          "s_fillet_start": 8,
+          "s_fillet_end": 18,
+          "s_cam_start": 30,
+          "s_rim_end": 42
+        }
+      },
+      "step1_preload": {
+        "sigma_rim_bending_max_MPa": 109.18675517460537,
+        "u_r_min_mm": -0.2921364903450012,
+        "cpress_max_MPa": 10.772668838500977,
+        "sigma_rim_bending_theta0_MPa": 77.12814331054688,
+        "sigma_rim_vm_max_MPa": 285.7955017089844,
+        "sigma_vm_fillet_max_MPa": 143.4674301147461,
+        "u_r_max_mm": 0.34929198026657104,
+        "sigma_rim_bending_cos2th_MPa": 74.82194586886936,
+        "sigma_vm_global_max_MPa": 329.10667419433594,
+        "sigma_rim_hoop_max_MPa": 290.85101318359375
+      },
+      "step2_loaded_63Nm": {
+        "T_rxn_Nmm": -60258.578073685974,
+        "delta_theta_twist_rad": 0.00024961352843867664,
+        "delta_theta_twist_arcmin": 0.8581081013342953,
+        "cpress_max_MPa": 10.778790473937988,
+        "T_equilibrium_error_pct": 4.351463375101628,
+        "T_rxn_Nm": -60.258578073685975,
+        "k_flex_Nm_rad": 252390.1664868193,
+        "sigma_vm_global_max_MPa": 330.19061279296875,
+        "sigma_vm_fillet_max_MPa": 166.76547241210938
+      }
+    },
+    "flexspline_rf1p5_L3": {
+      "mesh": {
+        "job": "flexspline_rf1p5_L3",
+        "rf_mm": 1.5,
+        "mesh_level": "L3",
+        "element_type": "C3D8I",
+        "n_theta": 128,
+        "n_wall": 4,
+        "n_fillet_arc": 16,
+        "flex_elements_C3D8I": 29696,
+        "flex_nodes": 37760,
+        "cam_elements_S4R": 2304,
+        "markers": {
+          "s_clamp_end": 3,
+          "s_fillet_start": 10,
+          "s_fillet_end": 26,
+          "s_cam_start": 42,
+          "s_rim_end": 58
+        }
+      },
+      "step1_preload": {
+        "sigma_rim_bending_max_MPa": 109.79516099359945,
+        "u_r_min_mm": -0.2930518090724945,
+        "cpress_max_MPa": 13.975421905517578,
+        "sigma_rim_bending_theta0_MPa": 75.92462921142578,
+        "sigma_rim_vm_max_MPa": 282.3795166015625,
+        "sigma_vm_fillet_max_MPa": 146.65423965454102,
+        "u_r_max_mm": 0.3493923544883728,
+        "sigma_rim_bending_cos2th_MPa": 60.349815261556415,
+        "sigma_vm_global_max_MPa": 353.29017639160156,
+        "sigma_rim_hoop_max_MPa": 285.7413024902344
+      },
+      "step2_loaded_63Nm": {
+        "T_rxn_Nmm": -59511.26748843447,
+        "delta_theta_twist_rad": 0.0002479064477945669,
+        "delta_theta_twist_arcmin": 0.8522395903625375,
+        "cpress_max_MPa": 13.665225982666016,
+        "T_equilibrium_error_pct": 5.5376706532786235,
+        "T_rxn_Nm": -59.51126748843447,
+        "k_flex_Nm_rad": 254128.1219607742,
+        "sigma_vm_global_max_MPa": 354.60616302490234,
+        "sigma_vm_fillet_max_MPa": 167.91852188110352
+      }
+    },
+    "flexspline_rf3p5_L2": {
+      "mesh": {
+        "job": "flexspline_rf3p5_L2",
+        "rf_mm": 3.5,
+        "mesh_level": "L2",
+        "element_type": "C3D8I",
+        "n_theta": 96,
+        "n_wall": 3,
+        "n_fillet_arc": 10,
+        "flex_elements_C3D8I": 12096,
+        "flex_nodes": 16512,
+        "cam_elements_S4R": 1344,
+        "markers": {
+          "s_clamp_end": 2,
+          "s_fillet_start": 8,
+          "s_fillet_end": 18,
+          "s_cam_start": 30,
+          "s_rim_end": 42
+        }
+      },
+      "step1_preload": {
+        "sigma_rim_bending_max_MPa": 111.49886308849607,
+        "u_r_min_mm": -0.2905175983905792,
+        "cpress_max_MPa": 10.175299644470215,
+        "sigma_rim_bending_theta0_MPa": 77.1381607055664,
+        "sigma_rim_vm_max_MPa": 287.9112854003906,
+        "sigma_vm_fillet_max_MPa": 165.90767288208008,
+        "u_r_max_mm": 0.34928596019744873,
+        "sigma_rim_bending_cos2th_MPa": 74.73848943349547,
+        "sigma_vm_global_max_MPa": 353.7139892578125,
+        "sigma_rim_hoop_max_MPa": 292.9970397949219
+      },
+      "step2_loaded_63Nm": {
+        "T_rxn_Nmm": -60225.77974529104,
+        "delta_theta_twist_rad": 0.00024127196107651374,
+        "delta_theta_twist_arcmin": 0.8294319050717347,
+        "cpress_max_MPa": 10.244392395019531,
+        "T_equilibrium_error_pct": 4.403524213823749,
+        "T_rxn_Nm": -60.225779745291035,
+        "k_flex_Nm_rad": 261116.12687568378,
+        "sigma_vm_global_max_MPa": 354.85034942626953,
+        "sigma_vm_fillet_max_MPa": 173.51962661743164
+      }
+    }
+  },
+  "mesh_convergence_rf1p5": {
+    "L1_sigma_vm_fillet_loaded_MPa": 171.472,
+    "L2_sigma_vm_fillet_loaded_MPa": 166.765,
+    "L3_sigma_vm_fillet_loaded_MPa": 167.919,
+    "shift_sigma_fillet_L2_to_L3_pct": 0.687,
+    "L1_u_r_max_mm": 0.34891,
+    "L2_u_r_max_mm": 0.34929,
+    "L3_u_r_max_mm": 0.34939,
+    "shift_ur_L2_to_L3_pct": 0.029,
+    "L1_sigma_rim_bending_MPa": 107.043,
+    "L2_sigma_rim_bending_MPa": 109.187,
+    "L3_sigma_rim_bending_MPa": 109.795,
+    "shift_rim_bending_L2_to_L3_pct": 0.554
+  },
+  "design_trade_rf1p5_vs_rf3p5": {
+    "rf1p5_preload_fillet_MPa": 143.467,
+    "rf1p5_loaded_fillet_MPa": 166.765,
+    "rf3p5_preload_fillet_MPa": 165.908,
+    "rf3p5_loaded_fillet_MPa": 173.52,
+    "fillet_stress_change_pct": 4.05,
+    "Kt_ratio_abaqus_loaded_1p5_over_3p5": 0.9611,
+    "Kt_ratio_abaqus_preload_1p5_over_3p5": 0.8647,
+    "fatigue_rf1p5": {
+      "sigma_alt_MPa": 143.467,
+      "sigma_mean_MPa": 85.017,
+      "SF_goodman": 2.367,
+      "SF_yield": 5.007
+    },
+    "fatigue_rf3p5": {
+      "sigma_alt_MPa": 165.908,
+      "sigma_mean_MPa": 50.83,
+      "SF_goodman": 2.255,
+      "SF_yield": 4.812
+    },
+    "k_flex_rf1p5_Nm_rad": 252390.2,
+    "k_flex_rf3p5_Nm_rad": 261116.1,
+    "tooth_root_notch_note": "Smooth equivalent cup rim (t=0.65 mm); real external gear teeth add a tooth-root Kt_tooth ~ 1.6-2.0 at the rim (bringing rim alternating stress near/above 420 MPa endurance limit if tooth-root fillet is sharp)."
+  },
+  "end_effector_deflection_breakdown": {
+    "P_tip_N": 180.0,
+    "T_out_Nm": 63.0,
+    "L_link_mm": 350.0,
+    "delta_link_bending_mm": 0.3146,
+    "delta_flexspline_rf1p5_mm": 0.0874,
+    "delta_flexspline_rf3p5_mm": 0.0844,
+    "delta_total_rf1p5_mm": 0.402,
+    "delta_total_rf3p5_mm": 0.3991,
+    "link_share_pct_rf1p5": 78.27,
+    "flexspline_share_pct_rf1p5": 21.73
+  },
+  "vtu_exports": {
+    "rf1p5_preload": "solver/results/flexspline_rf1p5_preload.vtu",
+    "rf1p5_loaded": "solver/results/flexspline_rf1p5_loaded.vtu",
+    "rf3p5_loaded": "solver/results/flexspline_rf3p5_loaded.vtu"
+  },
+  "theta_profile_csv": "solver/results/flexspline_theta_profile.csv"
+}
