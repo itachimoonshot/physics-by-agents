@@ -1,0 +1,76 @@
+{
+  "study": "warp-natario-metric-concept",
+  "overall_pass": true,
+  "gates_passed": 4,
+  "gates_total": 4,
+  "gates": {
+    "1_natario_divergence_free": {
+      "pass": true,
+      "div_ratio_nat_over_alc": 0.0006510687357655635,
+      "threshold_div_ratio": 0.001,
+      "theta_alcubierre_vs_exact_err_pct": 0.01628,
+      "threshold_theta_err_pct": 0.5
+    },
+    "2_adm_energy_pfenning_ford": {
+      "pass": true,
+      "threshold_pct": 3.0,
+      "sigma_R_20": {
+        "Delta_m": 5.0,
+        "sigma_R": 20.0,
+        "E_alcubierre_geom_m": -55.593619,
+        "E_alcubierre_M_sun": -0.037648,
+        "E_natario_geom_m": -4551.313997,
+        "E_natario_M_sun": -3.082148,
+        "E_thin_tanh_geom_m": -55.555556,
+        "E_thin_tanh_M_sun": -0.037622,
+        "E_pf_linear_geom_m": -166.666667,
+        "diff_vs_thin_tanh_pct": 0.0685
+      },
+      "sigma_R_10_baseline": {
+        "Delta_m": 10.0,
+        "sigma_R": 10.0,
+        "E_alcubierre_geom_m": -27.866415,
+        "E_alcubierre_M_sun": -0.018871,
+        "E_natario_geom_m": -610.780763,
+        "E_natario_M_sun": -0.41362,
+        "E_thin_tanh_geom_m": -27.777778,
+        "E_thin_tanh_M_sun": -0.018811,
+        "E_pf_linear_geom_m": -83.333333,
+        "diff_vs_thin_tanh_pct": 0.3191
+      },
+      "note": "Exact smooth-tanh thin-wall integral E_thin = -(1/36)*v_s^2*R^2/Delta (vs Pfenning-Ford piecewise-linear -(1/12)*v_s^2*R^2/Delta)."
+    },
+    "3_horizon_causality_and_wec": {
+      "pass": true,
+      "superluminal_1p5c": {
+        "v_s_c": 1.5,
+        "has_apparent_horizon": true,
+        "r_horizon_num_m": 103.46624,
+        "r_horizon_exact_m": 103.46574,
+        "r_horizon_err_pct": 0.00049,
+        "min_v_plus_c": -0.5
+      },
+      "subluminal_0p5c": {
+        "v_s_c": 0.5,
+        "has_apparent_horizon": false,
+        "r_horizon_num_m": null,
+        "r_horizon_exact_m": null,
+        "r_horizon_err_pct": 0.0,
+        "min_v_plus_c": 0.5
+      },
+      "WEC_alcubierre_violated": true,
+      "WEC_natario_violated": true,
+      "WEC_bobrick_martire_satisfied": true
+    },
+    "4_grid_convergence_L2_to_L3": {
+      "pass": true,
+      "threshold_pct": 1.0,
+      "shifts_L2_to_L3_pct": {
+        "E_alcubierre_pct": 0.0023,
+        "E_natario_pct": 0.0147,
+        "T00_max_alcubierre_pct": 0.32284,
+        "T00_max_natario_pct": 0.08483
+      }
+    }
+  }
+}

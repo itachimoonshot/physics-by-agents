@@ -1,0 +1,76 @@
+{
+  "study": "warp-natario-metric-concept (Ohmframe Toroidal Field-Ring Spacecraft Testbed)",
+  "solver": "SIMULIA Abaqus 2023 Standard (C3D8I)",
+  "loading": {
+    "B_field_T": 20.0,
+    "P_mag_MPa": 159.155,
+    "axial_accel_g": 2.0
+  },
+  "analytical_lame_thick_ring": {
+    "sigma_theta_Rin_MPa": 847.523,
+    "sigma_vm_Rin_MPa": 937.291,
+    "u_r_Rin_mm": 35.914,
+    "SF_yield_hoop_vs_1240MPa": 1.463
+  },
+  "abaqus_L1": {
+    "mesh": {
+      "job": "ring_fea_L1",
+      "level": "L1",
+      "element_type": "C3D8I",
+      "ring_elements": 1728,
+      "strut_elements": 192,
+      "total_elements": 1920,
+      "wallclock_s": 34.77
+    },
+    "total_axial_RF1_MN": 9.374271,
+    "ring_bore_hoop_max_MPa": 860.127712,
+    "job": "ring_fea_L1",
+    "ring_bore_ur_max_mm": 35.869941550852666,
+    "ring_vm_max_MPa": 933.636896,
+    "strut_radial_load_mean_MN": 33.38846422162772,
+    "strut_radial_share_pct": 0.5294153946346891,
+    "ring_bore_ur_mean_mm": 35.797962813967665,
+    "ring_bore_hoop_mean_MPa": 851.8944707557666,
+    "strut_vm_max_MPa": 433.27716,
+    "lorentz_radial_force_total_MN": 37840.0,
+    "flexure_vm_max_MPa": 254.781928,
+    "strut_radial_load_total_MN": 200.33078532976634
+  },
+  "abaqus_L2": {
+    "mesh": {
+      "job": "ring_fea_L2",
+      "level": "L2",
+      "element_type": "C3D8I",
+      "ring_elements": 5184,
+      "strut_elements": 288,
+      "total_elements": 5472,
+      "wallclock_s": 30.95
+    },
+    "total_axial_RF1_MN": 9.380839,
+    "ring_bore_hoop_max_MPa": 863.1348734273416,
+    "job": "ring_fea_L2",
+    "ring_bore_ur_max_mm": 35.885754079578454,
+    "ring_vm_max_MPa": 940.922656,
+    "strut_radial_load_mean_MN": 33.664174869677126,
+    "strut_radial_share_pct": 0.5337871279547113,
+    "ring_bore_ur_mean_mm": 35.80770423310139,
+    "ring_bore_hoop_mean_MPa": 850.5749834970023,
+    "strut_vm_max_MPa": 463.273072,
+    "lorentz_radial_force_total_MN": 37840.0,
+    "flexure_vm_max_MPa": 253.831976,
+    "strut_radial_load_total_MN": 201.98504921806276
+  },
+  "verification": {
+    "lame_hoop_diff_pct": 1.842,
+    "lame_hoop_pass_le_8pct": true,
+    "lame_ur_diff_pct": 0.296,
+    "L1_to_L2_hoop_shift_pct": 0.348,
+    "L1_to_L2_vm_shift_pct": 0.774,
+    "L1_to_L2_ur_shift_pct": 0.027,
+    "convergence_pass_le_2pct": true,
+    "SF_yield_ring_hoop": 1.437,
+    "SF_yield_ring_vm": 1.318,
+    "SF_yield_strut_vm": 2.374
+  },
+  "vtu_export": ".\\solver\\ring_fea\\concept_ring_fea.vtu"
+}

@@ -1,0 +1,149 @@
+{
+  "study": "warp-natario-metric-concept",
+  "generator": "Python VTK 9.6.2 + Matplotlib 3.11.0",
+  "script": ".\\paraview\\export_warp_meshes.py",
+  "units": "meters (bubble radius R = 100 m, wall Delta = 10 m)",
+  "exports": {
+    "alcubierre_theta_slice": {
+      "ply": ".\\paraview\\alcubierre_theta_slice.ply",
+      "size_bytes": 244392,
+      "vertices": 6052,
+      "triangles": 11792,
+      "scalar_min": -0.04924909,
+      "scalar_max": 0.04991542,
+      "finite_verified": true,
+      "bbox_m": {
+        "xmin": -179.833,
+        "xmax": 178.496,
+        "ymin": -176.977,
+        "ymax": 176.977,
+        "zmin": 0.0,
+        "zmax": 0.0
+      }
+    },
+    "natario_shear_slice": {
+      "ply": ".\\paraview\\natario_shear_slice.ply",
+      "size_bytes": 244392,
+      "vertices": 6052,
+      "triangles": 11792,
+      "scalar_min": 0.0,
+      "scalar_max": 0.14782804,
+      "finite_verified": true,
+      "bbox_m": {
+        "xmin": -179.833,
+        "xmax": 178.496,
+        "ymin": -176.977,
+        "ymax": 176.977,
+        "zmin": 0.0,
+        "zmax": 0.0
+      }
+    },
+    "energy_torus_alcubierre": {
+      "ply": ".\\paraview\\energy_torus_alcubierre.ply",
+      "size_bytes": 278038,
+      "vertices": 5292,
+      "triangles": 10368,
+      "scalar_min": 0.19317961,
+      "scalar_max": 0.99967134,
+      "finite_verified": true,
+      "bbox_m": {
+        "xmin": -90.522,
+        "xmax": 90.167,
+        "ymin": -110.626,
+        "ymax": 110.626,
+        "zmin": -110.626,
+        "zmax": 110.626
+      }
+    },
+    "energy_torus_natario": {
+      "ply": ".\\paraview\\energy_torus_natario.ply",
+      "size_bytes": 1585591,
+      "vertices": 29601,
+      "triangles": 60461,
+      "scalar_min": 0.0,
+      "scalar_max": 1.0,
+      "finite_verified": true,
+      "bbox_m": {
+        "xmin": -101.366,
+        "xmax": 100.863,
+        "ymin": -116.15,
+        "ymax": 116.156,
+        "zmin": -116.156,
+        "zmax": 116.156
+      }
+    },
+    "energy_shell_bobrick_martire": {
+      "ply": ".\\paraview\\energy_shell_bobrick_martire.ply",
+      "size_bytes": 979482,
+      "vertices": 18528,
+      "triangles": 36835,
+      "scalar_min": 0.23945661,
+      "scalar_max": 0.48312971,
+      "finite_verified": true,
+      "bbox_m": {
+        "xmin": -108.195,
+        "xmax": 107.608,
+        "ymin": -107.046,
+        "ymax": 107.056,
+        "zmin": -107.056,
+        "zmax": 107.056
+      }
+    },
+    "concept_ring_fea_mises": {
+      "ply": ".\\paraview\\concept_ring_fea_mises.ply",
+      "size_bytes": 150063,
+      "vertices": 3660,
+      "triangles": 7296,
+      "finite_verified": true,
+      "bbox_m": {
+        "xmin": -2.2,
+        "xmax": 2.2,
+        "ymin": -10.4,
+        "ymax": 10.4,
+        "zmin": -10.4,
+        "zmax": 10.4
+      },
+      "scalar_field": "S_Mises [MPa]",
+      "colormap": "inferno (0.0 to 1000.0 MPa)",
+      "scalar_min": 20.8071,
+      "scalar_max": 940.9227
+    },
+    "concept_ring_fea_deformed_25x": {
+      "ply": ".\\paraview\\concept_ring_fea_deformed_25x.ply",
+      "size_bytes": 150063,
+      "vertices": 3660,
+      "triangles": 7296,
+      "finite_verified": true,
+      "bbox_m": {
+        "xmin": -2.7375,
+        "xmax": 1.6584,
+        "ymin": -11.2333,
+        "ymax": 11.2333,
+        "zmin": -11.2358,
+        "zmax": 11.2358
+      },
+      "scalar_field": "S_Mises [MPa]",
+      "colormap": "inferno (0.0 to 1000.0 MPa)",
+      "scalar_min": 20.8071,
+      "scalar_max": 940.9227,
+      "warp_scale_xyz": [
+        1.0,
+        25.0,
+        25.0
+      ],
+      "warp_note": "Radial/in-plane Uy,Uz amplified 25x (+35.81 mm -> +0.90 m visual Lorentz breathing); axial Ux kept at 1x (-0.5416 m true 2g flex) to prevent -13.54 m aft translation."
+    }
+  },
+  "colorbars": {
+    "theta": ".\\paraview\\pv_colorbar_theta.png",
+    "energy": ".\\paraview\\pv_colorbar_energy.png",
+    "ring_mises": ".\\paraview\\pv_colorbar_ring_mises.png"
+  },
+  "preview_png": ".\\paraview\\pv_warp_preview.png",
+  "verification": {
+    "all_ply_present": true,
+    "zero_nans_verified": true,
+    "ring_fea_plys_present": true,
+    "ring_fea_zero_nans": true
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "project": "warp-natario-metric-concept",
+  "assembly": "Ohmframe Toroidal Field-Ring Spacecraft Testbed",
+  "cad_engine": "CadQuery 2.8.0 (OpenCascade)",
+  "units": "meters",
+  "coordinate_frame": {
+    "X": "longitudinal flight axis (+X forward bow, -X aft), main torus center at X=0.0 m",
+    "Y_Z": "radial plane of toroidal ring centered at (Y=0, Z=0)",
+    "natario_bubble_radius_m": 10.0
+  },
+  "tessellation": {
+    "linear_deflection_m": 0.025,
+    "angular_deflection_deg": 8.0,
+    "stl_format": "binary"
+  },
+  "verification": {
+    "part_count": 8,
+    "all_valid": true,
+    "all_stl_watertight": true,
+    "total_triangles": 188975,
+    "registration_check": {
+      "torus_x_span_m": [
+        -2.2,
+        2.2
+      ],
+      "torus_x_error_mm": 0.0,
+      "torus_base_r_in_m": 8.6,
+      "torus_base_r_out_m": 10.4,
+      "torus_rib_r_out_m": 10.75,
+      "within_1mm_tolerance": true
+    }
+  },
+  "parts": [
+    {
+      "name": "torus_structural_jacket",
+      "material": "Inconel 718 Cryogenic Containment Ring",
+      "description": "Outer structural jacket (R_in=8.60 m, R_out=10.40 m, X=[-2.20, 2.20] m) with 12 rib collars & bosses",
+      "step_file": "torus_structural_jacket.step",
+      "stl_file": "torus_structural_jacket.stl",
+      "solid_count": 1,
+      "brep_valid": true,
+      "volume_m3": 474.129137,
+      "bbox": {
+        "min_m": [
+          -2.2,
+          -10.75,
+          -10.75
+        ],
+        "max_m": [
+          2.2,
+          10.75,
+          10.75
+        ],
+        "size_m": [
+          4.4,
+          21.5,
+          21.5
+        ]
+      },
+      "stl_audit": {
+        "triangle_count": 6516,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "orientation_mismatches": 0,
+        "degenerate_triangles": 0,
+        "stl_volume_m3": 473.960624,
+        "watertight": true
+      }
+    },
+    {
+      "name": "torus_structural_jacket_cutaway",
+      "material": "Inconel 718 Cryogenic Containment Ring (Cutaway)",
+      "description": "Hollowed jacket (0.22 m wall, cavity R=8.82..10.18 m, X=[-1.95, 1.95] m) with Y>=0, Z>=0 quadrant removed",
+      "step_file": "torus_structural_jacket_cutaway.step",
+      "stl_file": "torus_structural_jacket_cutaway.stl",
+      "solid_count": 1,
+      "brep_valid": true,
+      "volume_m3": 118.108814,
+      "bbox": {
+        "min_m": [
+          -2.2,
+          -10.75,
+          -10.75
+        ],
+        "max_m": [
+          2.2,
+          10.75,
+          10.75
+        ],
+        "size_m": [
+          4.4,
+          21.5,
+          21.5
+        ]
+      },
+      "stl_audit": {
+        "triangle_count": 5108,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "orientation_mismatches": 0,
+        "degenerate_triangles": 0,
+        "stl_volume_m3": 118.171799,
+        "watertight": true
+      }
+    },
+    {
+      "name": "torus_rebco_coils",
+      "material": "REBCO Superconducting Copper/Tape Coils",
+      "description": "6 coaxial pancake magnet coils (R=8.88..10.12 m, X=[-1.80, 1.80] m) + 4 circumferential LHe pipes (OD 0.18 m)",
+      "step_file": "torus_rebco_coils.step",
+      "stl_file": "torus_rebco_coils.stl",
+      "solid_count": 10,
+      "brep_valid": true,
+      "volume_m3": 200.462171,
+      "bbox": {
+        "min_m": [
+          -1.8,
+          -10.12,
+          -10.12
+        ],
+        "max_m": [
+          1.8,
+          10.12,
+          10.12
+        ],
+        "size_m": [
+          3.6,
+          20.24,
+          20.24
+        ]
+      },
+      "stl_audit": {
+        "triangle_count": 73440,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "orientation_mismatches": 0,
+        "degenerate_triangles": 0,
+        "stl_volume_m3": 200.294739,
+        "watertight": true
+      }
+    },
+    {
+      "name": "radial_cryo_struts",
+      "material": "Ti-6Al-4V Cryogenic Suspension Struts",
+      "description": "6 radial struts at 0..300 deg (r=3.20..8.60 m) with clevis mounts and corrugated radial flexure bellows",
+      "step_file": "radial_cryo_struts.step",
+      "stl_file": "radial_cryo_struts.stl",
+      "solid_count": 6,
+      "brep_valid": true,
+      "volume_m3": 7.969926,
+      "bbox": {
+        "min_m": [
+          -0.38,
+          -8.6,
+          -7.637818
+        ],
+        "max_m": [
+          0.38,
+          8.6,
+          7.637818
+        ],
+        "size_m": [
+          0.76,
+          17.2,
+          15.275637
+        ]
+      },
+      "stl_audit": {
+        "triangle_count": 37848,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "orientation_mismatches": 0,
+        "degenerate_triangles": 0,
+        "stl_volume_m3": 7.968275,
+        "watertight": true
+      }
+    },
+    {
+      "name": "payload_minkowski_core",
+      "material": "Al-Li / Whipple Shield Habitat & Interferometer Core",
+      "description": "Central core (R=3.20 m, X=[-6.20, 6.20] m), Whipple nose dome (to X=+9.20 m), stiffeners, turrets, docking collars",
+      "step_file": "payload_minkowski_core.step",
+      "stl_file": "payload_minkowski_core.stl",
+      "solid_count": 1,
+      "brep_valid": true,
+      "volume_m3": 457.280542,
+      "bbox": {
+        "min_m": [
+          -6.2,
+          -3.84,
+          -3.72
+        ],
+        "max_m": [
+          9.2,
+          3.84,
+          3.72
+        ],
+        "size_m": [
+          15.4,
+          7.68,
+          7.44
+        ]
+      },
+      "stl_audit": {
+        "triangle_count": 15439,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "orientation_mismatches": 0,
+        "degenerate_triangles": 1,
+        "stl_volume_m3": 456.676,
+        "watertight": true
+      }
+    },
+    {
+      "name": "aft_cryo_power_module",
+      "material": "Titanium/MLI Aft Cryocooler & Compact Power Core",
+      "description": "Tapered adapter + aft core (R=2.40 m, X=[-12.50, -6.20] m), 4 cryo ducts, 4 aft gimbaled thruster bells (-14.20 m)",
+      "step_file": "aft_cryo_power_module.step",
+      "stl_file": "aft_cryo_power_module.stl",
+      "solid_count": 1,
+      "brep_valid": true,
+      "volume_m3": 128.355967,
+      "bbox": {
+        "min_m": [
+          -14.2,
+          -3.2,
+          -3.2
+        ],
+        "max_m": [
+          -0.4,
+          3.2,
+          3.2
+        ],
+        "size_m": [
+          13.8,
+          6.4,
+          6.4
+        ]
+      },
+      "stl_audit": {
+        "triangle_count": 28080,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "orientation_mismatches": 0,
+        "degenerate_triangles": 28,
+        "stl_volume_m3": 128.207598,
+        "watertight": true
+      }
+    },
+    {
+      "name": "thermal_radiator_wings",
+      "material": "Carbon-Carbon Waste-Heat Radiator Panels",
+      "description": "Twin +/-Y radiator wings (X=[-11.80, -6.80] m, |Y|=[2.50, 11.20] m, Z=[-0.08, 0.08] m) with spines & headers",
+      "step_file": "thermal_radiator_wings.step",
+      "stl_file": "thermal_radiator_wings.stl",
+      "solid_count": 2,
+      "brep_valid": true,
+      "volume_m3": 7.387179,
+      "bbox": {
+        "min_m": [
+          -11.8,
+          -11.2,
+          -0.08
+        ],
+        "max_m": [
+          -6.8,
+          11.2,
+          0.08
+        ],
+        "size_m": [
+          5.0,
+          22.4,
+          0.16
+        ]
+      },
+      "stl_audit": {
+        "triangle_count": 8232,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "orientation_mismatches": 0,
+        "degenerate_triangles": 0,
+        "stl_volume_m3": 7.386898,
+        "watertight": true
+      }
+    },
+    {
+      "name": "secondary_trim_coils",
+      "material": "NbTi/Inconel Quadrupole Field-Trim Rings",
+      "description": "Twin trim rings at X=+/-4.80 m (R=4.60..5.20 m, W=0.65 m) with 6 diagonal struts each to payload core",
+      "step_file": "secondary_trim_coils.step",
+      "stl_file": "secondary_trim_coils.stl",
+      "solid_count": 2,
+      "brep_valid": true,
+      "volume_m3": 24.231691,
+      "bbox": {
+        "min_m": [
+          -5.125,
+          -5.2,
+          -5.2
+        ],
+        "max_m": [
+          5.125,
+          5.2,
+          5.2
+        ],
+        "size_m": [
+          10.25,
+          10.4,
+          10.4
+        ]
+      },
+      "stl_audit": {
+        "triangle_count": 14312,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "orientation_mismatches": 0,
+        "degenerate_triangles": 0,
+        "stl_volume_m3": 24.209379,
+        "watertight": true
+      }
+    }
+  ]
+}
